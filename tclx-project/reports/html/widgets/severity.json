@@ -1,0 +1,141 @@
+[ {
+  "uid" : "259d984acfabfd07",
+  "name" : "test_api_case[12 - 更新地址]",
+  "time" : {
+    "start" : 1765423135775,
+    "stop" : 1765423135902,
+    "duration" : 127
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "8be041981c0feb28",
+  "name" : "test_api_case[5 - 登录-用户名错误]",
+  "time" : {
+    "start" : 1765423135236,
+    "stop" : 1765423135290,
+    "duration" : 54
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "53a1f7f1da0ffbd4",
+  "name" : "test_api_case[8 - 登录-用户名和密码都为空]",
+  "time" : {
+    "start" : 1765423135393,
+    "stop" : 1765423135436,
+    "duration" : 43
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "bcfe332e7faa91b8",
+  "name" : "test_api_case[4 - 登录-密码为空]",
+  "time" : {
+    "start" : 1765423135181,
+    "stop" : 1765423135233,
+    "duration" : 52
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "2f47da51d5901149",
+  "name" : "test_api_case[11 - 添加地址]",
+  "time" : {
+    "start" : 1765423135690,
+    "stop" : 1765423135769,
+    "duration" : 79
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "1c77cac6eab78d85",
+  "name" : "test_api_case[9 - 添加地址]",
+  "time" : {
+    "start" : 1765423135441,
+    "stop" : 1765423135579,
+    "duration" : 138
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "89b71dde3fdf84a3",
+  "name" : "test_api_case[7 - 登录-用户名为空]",
+  "time" : {
+    "start" : 1765423135342,
+    "stop" : 1765423135389,
+    "duration" : 47
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "db68182159b6528b",
+  "name" : "test_api_case[1 - 登录-正常]",
+  "time" : {
+    "start" : 1765423134833,
+    "stop" : 1765423134928,
+    "duration" : 95
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "dd99790a4a64c554",
+  "name" : "test_api_case[13 - 查询地址列表]",
+  "time" : {
+    "start" : 1765423135908,
+    "stop" : 1765423136008,
+    "duration" : 100
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "3170d5531190d0c2",
+  "name" : "test_api_case[3 - 登录-密码含特殊字符]",
+  "time" : {
+    "start" : 1765423135009,
+    "stop" : 1765423135174,
+    "duration" : 165
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "12100e9160ce26d8",
+  "name" : "test_api_case[14 - 设置默认地址]",
+  "time" : {
+    "start" : 1765423136016,
+    "stop" : 1765423136109,
+    "duration" : 93
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "4eb7129c1bb0327b",
+  "name" : "test_api_case[6 - 登录-用户名为特殊字符]",
+  "time" : {
+    "start" : 1765423135295,
+    "stop" : 1765423135339,
+    "duration" : 44
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "190d93a0cddb009d",
+  "name" : "test_api_case[2 - 登录-密码错误]",
+  "time" : {
+    "start" : 1765423134934,
+    "stop" : 1765423135004,
+    "duration" : 70
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "eb7d489f5c7c6bcc",
+  "name" : "test_api_case[10 - 删除地址]",
+  "time" : {
+    "start" : 1765423135585,
+    "stop" : 1765423135686,
+    "duration" : 101
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]

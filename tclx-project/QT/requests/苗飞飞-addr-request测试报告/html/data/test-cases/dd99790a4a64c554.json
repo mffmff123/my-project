@@ -1,0 +1,237 @@
+{
+  "uid" : "dd99790a4a64c554",
+  "name" : "test_api_case[13 - 查询地址列表]",
+  "fullName" : "testcases.test_api_excel_driver.TestAllDrivers#test_api_case",
+  "historyId" : "11bf265f681e48de5d21d2e7a5a10251",
+  "time" : {
+    "start" : 1765423135908,
+    "stop" : 1765423136008,
+    "duration" : 100
+  },
+  "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+  "descriptionHtml" : "<pre><code>    利用执行器执行用例\n\n    Args:\n        case (dict): 测试用例数据\n        request_handler: 请求处理器fixture\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "request_handler",
+    "time" : {
+      "start" : 1765423134830,
+      "stop" : 1765423134832,
+      "duration" : 2
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "hasContent" : false,
+    "stepsCount" : 0
+  }, {
+    "name" : "data_handler",
+    "time" : {
+      "start" : 1765423134832,
+      "stop" : 1765423134832,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "hasContent" : false,
+    "stepsCount" : 0
+  }, {
+    "name" : "clear_data_handler",
+    "time" : {
+      "start" : 1765423135908,
+      "stop" : 1765423135908,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "hasContent" : false,
+    "stepsCount" : 0
+  }, {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers",
+    "time" : {
+      "start" : 1765423135908,
+      "stop" : 1765423135908,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "testStage" : {
+    "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "执行用例: 13 - 查询地址列表",
+      "time" : {
+        "start" : 1765423135909,
+        "stop" : 1765423136008,
+        "duration" : 99
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "757ad5de12d83eb3",
+        "name" : "Curl命令",
+        "source" : "757ad5de12d83eb3.txt",
+        "type" : "text/plain",
+        "size" : 191
+      }, {
+        "uid" : "db4d02ef25555262",
+        "name" : "请求URL",
+        "source" : "db4d02ef25555262.txt",
+        "type" : "text/plain",
+        "size" : 43
+      }, {
+        "uid" : "4d361f0d14b5f49d",
+        "name" : "请求头",
+        "source" : "4d361f0d14b5f49d.json",
+        "type" : "application/json",
+        "size" : 102
+      }, {
+        "uid" : "e385da676de3defa",
+        "name" : "请求JSON数据",
+        "source" : "e385da676de3defa.json",
+        "type" : "application/json",
+        "size" : 29
+      }, {
+        "uid" : "c5623b9a4764cb23",
+        "name" : "响应状态码",
+        "source" : "c5623b9a4764cb23.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "17996835cd4893ff",
+        "name" : "响应头",
+        "source" : "17996835cd4893ff.json",
+        "type" : "application/json",
+        "size" : 226
+      }, {
+        "uid" : "bc0582c061e776a0",
+        "name" : "响应体",
+        "source" : "bc0582c061e776a0.txt",
+        "type" : "text/plain",
+        "size" : 42389
+      }, {
+        "uid" : "6607ffbb441b7356",
+        "name" : "当前变量",
+        "source" : "6607ffbb441b7356.json",
+        "type" : "application/json",
+        "size" : 75
+      } ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 8,
+      "hasContent" : true,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ {
+      "uid" : "c0d70e9d71a4ae6b",
+      "name" : "log",
+      "source" : "c0d70e9d71a4ae6b.txt",
+      "type" : "text/plain",
+      "size" : 44442
+    } ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 9,
+    "hasContent" : true,
+    "stepsCount" : 1
+  },
+  "afterStages" : [ {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers::0",
+    "time" : {
+      "start" : 1765423136008,
+      "stop" : 1765423136008,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "hasContent" : false,
+    "stepsCount" : 0
+  }, {
+    "name" : "clear_data_handler::0",
+    "time" : {
+      "start" : 1765423136009,
+      "stop" : 1765423136009,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "story",
+    "value" : "Excel测试用例执行"
+  }, {
+    "name" : "feature",
+    "value" : "API接口测试"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases"
+  }, {
+    "name" : "suite",
+    "value" : "test_api_excel_driver"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestAllDrivers"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-TO4CVT2"
+  }, {
+    "name" : "thread",
+    "value" : "9652-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.test_api_excel_driver"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case",
+    "value" : "{'case_id': '13', 'case_name': '查询地址列表', 'method': 'POST', 'url': '/api/address/list', 'headers': '｛\"Authorization\":\"Bearer {{x}}\",\"Content-Type\":\"application/json\"｝', 'params': '', 'body': '{\\n    \"username\": \"testuser1\"\\n  }', 'expected_status': '200', 'expected_content': '', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': '{\"success\": true, \"message\": \"查询成功\"}'}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "dd99790a4a64c554.json",
+  "parameterValues" : [ "{'case_id': '13', 'case_name': '查询地址列表', 'method': 'POST', 'url': '/api/address/list', 'headers': '｛\"Authorization\":\"Bearer {{x}}\",\"Content-Type\":\"application/json\"｝', 'params': '', 'body': '{\\n    \"username\": \"testuser1\"\\n  }', 'expected_status': '200', 'expected_content': '', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': '{\"success\": true, \"message\": \"查询成功\"}'}" ]
+}

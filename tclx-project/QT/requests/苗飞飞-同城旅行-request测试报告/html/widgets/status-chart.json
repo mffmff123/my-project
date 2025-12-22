@@ -1,0 +1,181 @@
+[ {
+  "uid" : "3ad4d4c93d9310b7",
+  "name" : "test_api_case[9 - 测试汉字和点的组合]",
+  "time" : {
+    "start" : 1765422190212,
+    "stop" : 1765422190352,
+    "duration" : 140
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "c7759af61b29594",
+  "name" : "test_api_case[5 - 查询订单-错误订单号]",
+  "time" : {
+    "start" : 1765422193078,
+    "stop" : 1765422194055,
+    "duration" : 977
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "914ccdfac6939000",
+  "name" : "test_api_case[7 - 测试纯数字]",
+  "time" : {
+    "start" : 1765422189872,
+    "stop" : 1765422190057,
+    "duration" : 185
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "2d1db2dfe94b2801",
+  "name" : "test_api_case[2 - 测试两个字]",
+  "time" : {
+    "start" : 1765422188901,
+    "stop" : 1765422189126,
+    "duration" : 225
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "44358596389d3bd",
+  "name" : "test_api_case[3 - 查询订单-订单号为空]",
+  "time" : {
+    "start" : 1765422192437,
+    "stop" : 1765422192923,
+    "duration" : 486
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "eedcfb757e4bb382",
+  "name" : "test_api_case[4 - 测试四个字]",
+  "time" : {
+    "start" : 1765422189257,
+    "stop" : 1765422189399,
+    "duration" : 142
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "b7ef9dece4da8e6",
+  "name" : "test_api_case[5 - 测试25个字]",
+  "time" : {
+    "start" : 1765422189403,
+    "stop" : 1765422189733,
+    "duration" : 330
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "c3024d57ffb0ed7c",
+  "name" : "test_api_case[8 - 测试特殊字符]",
+  "time" : {
+    "start" : 1765422190061,
+    "stop" : 1765422190208,
+    "duration" : 147
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "4d5166189caecc29",
+  "name" : "test_api_case[4 - 测试]",
+  "time" : {
+    "start" : 1765422192927,
+    "stop" : 1765422193074,
+    "duration" : 147
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "f8e53d245a04c784",
+  "name" : "test_api_case[6 - 测试26个字]",
+  "time" : {
+    "start" : 1765422189737,
+    "stop" : 1765422189865,
+    "duration" : 128
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ae679e72bad69c6",
+  "name" : "test_api_case[12 - 测试汉字和英文组合]",
+  "time" : {
+    "start" : 1765422190606,
+    "stop" : 1765422190721,
+    "duration" : 115
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "c0aaa41af6541941",
+  "name" : "test_api_case[11 - 测试纯英文]",
+  "time" : {
+    "start" : 1765422190475,
+    "stop" : 1765422190600,
+    "duration" : 125
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "39dad3b4f9390537",
+  "name" : "test_api_case[10 - 测试汉字和数字组合]",
+  "time" : {
+    "start" : 1765422190356,
+    "stop" : 1765422190471,
+    "duration" : 115
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "fe3e943345fe0e97",
+  "name" : "test_api_case[1 - 测试一个字]",
+  "time" : {
+    "start" : 1765422188591,
+    "stop" : 1765422188897,
+    "duration" : 306
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "98e3bef4ccce9a8c",
+  "name" : "test_api_case[6 - 测试]",
+  "time" : {
+    "start" : 1765422194059,
+    "stop" : 1765422194223,
+    "duration" : 164
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "627498fddcd7218a",
+  "name" : "test_api_case[2 - 测试]",
+  "time" : {
+    "start" : 1765422192308,
+    "stop" : 1765422192432,
+    "duration" : 124
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "8ede1d19f59d3c23",
+  "name" : "test_api_case[3 - 测试三个字]",
+  "time" : {
+    "start" : 1765422189131,
+    "stop" : 1765422189254,
+    "duration" : 123
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "3f0ba3a3c9c84865",
+  "name" : "test_api_case[1 - 查询订单-正确订单号]",
+  "time" : {
+    "start" : 1765422190725,
+    "stop" : 1765422192304,
+    "duration" : 1579
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]

@@ -1,0 +1,99 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Thu Dec 11 11:18:55 CST 2025","Thu Dec 11 11:18:55 CST 2025","138","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[9 - 添加地址]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:18:55 CST 2025","Thu Dec 11 11:18:55 CST 2025","165","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[3 - 登录-密码含特殊字符]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:18:55 CST 2025","Thu Dec 11 11:18:55 CST 2025","54","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[5 - 登录-用户名错误]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:18:55 CST 2025","Thu Dec 11 11:18:56 CST 2025","100","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[13 - 查询地址列表]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:18:55 CST 2025","Thu Dec 11 11:18:55 CST 2025","44","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[6 - 登录-用户名为特殊字符]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:18:54 CST 2025","Thu Dec 11 11:18:54 CST 2025","95","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[1 - 登录-正常]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:18:55 CST 2025","Thu Dec 11 11:18:55 CST 2025","47","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[7 - 登录-用户名为空]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:18:55 CST 2025","Thu Dec 11 11:18:55 CST 2025","52","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[4 - 登录-密码为空]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:18:55 CST 2025","Thu Dec 11 11:18:55 CST 2025","79","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[11 - 添加地址]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:18:55 CST 2025","Thu Dec 11 11:18:55 CST 2025","101","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[10 - 删除地址]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:18:55 CST 2025","Thu Dec 11 11:18:55 CST 2025","43","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[8 - 登录-用户名和密码都为空]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:18:55 CST 2025","Thu Dec 11 11:18:55 CST 2025","127","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[12 - 更新地址]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:18:54 CST 2025","Thu Dec 11 11:18:55 CST 2025","70","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[2 - 登录-密码错误]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:18:56 CST 2025","Thu Dec 11 11:18:56 CST 2025","93","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[14 - 设置默认地址]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "

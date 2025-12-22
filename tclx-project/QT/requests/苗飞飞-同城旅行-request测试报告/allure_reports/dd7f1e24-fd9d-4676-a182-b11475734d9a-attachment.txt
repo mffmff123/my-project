@@ -1,0 +1,48 @@
+INFO     api_automation:test_executor.py:28 开始执行测试用例: 3 - 查询订单-订单号为空
+INFO     api_automation:test_executor.py:92 发送 GET 请求到 https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test1
+INFO     api_automation:request_handler.py:163 ==================================================
+INFO     api_automation:request_handler.py:164 请求方法: GET
+INFO     api_automation:request_handler.py:165 Curl命令: curl -X GET --data '' https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test1
+INFO     api_automation:request_handler.py:166 请求URL: https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test1
+INFO     api_automation:request_handler.py:167 请求头: {
+  "Content-Type": "application/x-www-form-urlencoded"
+}
+INFO     api_automation:request_handler.py:198 通过content-type检查到为json类型，请求开始发送
+INFO     api_automation:request_handler.py:199 请求JSON数据: {}
+INFO     api_automation:request_handler.py:206 ------------------------------
+INFO     api_automation:request_handler.py:229 收到响应
+INFO     api_automation:request_handler.py:230 状态码: 200
+INFO     api_automation:request_handler.py:231 响应头: {
+  "Date": "Thu, 11 Dec 2025 03:03:12 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "22",
+  "Connection": "keep-alive",
+  "CF-RAY": "9ac1bf5d7cce9d5c-HKG",
+  "x-srv-trace": "v=1;t=7e36ae2432198406",
+  "x-srv-span": "v=1;s=9ffea35fb2155235",
+  "access-control-allow-origin": "*",
+  "x-ratelimit-limit": "120",
+  "x-ratelimit-remaining": "115",
+  "x-ratelimit-reset": "1765422229",
+  "etag": "W/\"16-wJFIRaTpHdCJ6mkGQjODVWFmoUk\"",
+  "vary": "Accept-Encoding",
+  "x-envoy-upstream-service-time": "179",
+  "cf-cache-status": "DYNAMIC",
+  "Server": "cloudflare"
+}
+INFO     api_automation:request_handler.py:232 响应体: {
+    "orderno": " "
+}
+INFO     api_automation:request_handler.py:233 耗时: 0.479964秒
+INFO     api_automation:request_handler.py:234 ==================================================
+INFO     api_automation:test_executor.py:113 执行状态码断言: 期望 200 实际 200
+INFO     api_automation:assert_handler.py:149 断言成功: JSON内容深度匹配（已忽略动态字段）
+INFO     api_automation:test_executor.py:130 执行内容包含断言: 期望包含 '{
+    "orderno": " "
+}'
+INFO     api_automation:assert_handler.py:149 断言成功: JSON内容深度匹配（已忽略动态字段）
+INFO     api_automation:test_executor.py:226 开始提取变量（简化格式）: 键=z=json.orderno
+INFO     api_automation:data_handler.py:177 JSON路径提取成功: orderno ->  
+INFO     api_automation:data_handler.py:23 设置变量: z =  
+INFO     api_automation:test_executor.py:258 变量提取成功: z =  
+INFO     api_automation:test_executor.py:280 测试用例执行完成: 3 - 查询订单-订单号为空

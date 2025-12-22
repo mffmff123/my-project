@@ -1,0 +1,18 @@
+{
+  "Date": "Thu, 11 Dec 2025 03:03:13 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Transfer-Encoding": "chunked",
+  "Connection": "keep-alive",
+  "Content-Encoding": "gzip",
+  "x-srv-trace": "v=1;t=3011640a0dc3069c",
+  "x-srv-span": "v=1;s=a56697ceb7dd15cd",
+  "access-control-allow-origin": "*",
+  "x-ratelimit-limit": "120",
+  "x-ratelimit-remaining": "114",
+  "x-ratelimit-reset": "1765422229",
+  "vary": "Accept-Encoding",
+  "x-envoy-upstream-service-time": "642",
+  "cf-cache-status": "DYNAMIC",
+  "Server": "cloudflare",
+  "CF-RAY": "9ac1bf61bb2b9d5c-HKG"
+}

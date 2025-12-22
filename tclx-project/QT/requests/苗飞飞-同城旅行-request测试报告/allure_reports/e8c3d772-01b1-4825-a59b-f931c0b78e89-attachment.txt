@@ -1,0 +1,1 @@
+{"data":{"payable":false,"retcode":12,"retdesc":"请勿连续输入相同符号"},"errorMessage":"请勿连续输入相同符号","errorCode":"12","meta":{"cost":{"sub":{"aspectAddTraceLogTime":0,"checkGuestNameValid":5},"total":7,"count":{"aspectAddTraceLogTime":1,"checkGuestNameValid":1}},"size":{"outer":161},"useCache":{"all":0}},"oriLangTextList":null,"error":false}

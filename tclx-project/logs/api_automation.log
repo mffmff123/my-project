@@ -1,0 +1,519 @@
+2025-12-11 11:18:53,737 - api_automation - INFO - 解析命令行参数完成
+2025-12-11 11:18:53,737 - api_automation - INFO - 参数详情: serve_report=False, generate_report=True, type=excel, file=None, env=None
+2025-12-11 11:18:53,737 - api_automation - INFO - 开始执行API自动化测试
+2025-12-11 11:18:53,737 - api_automation - INFO - 测试路径: None
+2025-12-11 11:18:53,737 - api_automation - INFO - 测试类型: excel
+2025-12-11 11:18:53,737 - api_automation - INFO - 运行环境: None
+2025-12-11 11:18:53,738 - api_automation - INFO - 运行Excel测试用例
+2025-12-11 11:18:53,738 - api_automation - INFO - 执行命令: pytest testcases/test_api_excel_driver.py -v --alluredir=./reports/allure_reports --clean-alluredir
+2025-12-11 11:18:53,738 - api_automation - INFO - ['pytest', 'testcases/test_api_excel_driver.py', '-v', '--alluredir=./reports/allure_reports', '--clean-alluredir']
+2025-12-11 11:18:53,820 - api_automation - INFO - 当前操作系统为Windows，使用shell=True
+2025-12-11 11:18:54,797 - api_automation - INFO - 查找所有测试文件，找到 1 个文件
+2025-12-11 11:18:54,797 - api_automation - INFO - 读取测试文件: D:\pythonProject8\ifrit-apitest\data/excel_data\test_case_addr_02.xls
+2025-12-11 11:18:54,798 - api_automation - INFO - 开始读取测试用例文件: D:\pythonProject8\ifrit-apitest\data/excel_data\test_case_addr_02.xls
+2025-12-11 11:18:54,798 - api_automation - INFO - 文件是否存在: True
+2025-12-11 11:18:54,798 - api_automation - INFO - 检测到.xls文件，使用xlrd引擎读取
+2025-12-11 11:18:54,811 - api_automation - INFO - 成功读取文件，数据行数: 14
+2025-12-11 11:18:54,821 - api_automation - INFO - 从 D:\pythonProject8\ifrit-apitest\data/excel_data\test_case_addr_02.xls 成功读取 14 条测试用例
+2025-12-11 11:18:54,822 - api_automation - INFO - 从 D:\pythonProject8\ifrit-apitest\data/excel_data\test_case_addr_02.xls 加载了 14 条测试用例
+2025-12-11 11:18:54,822 - api_automation - INFO - 总共加载了 14 条测试用例
+2025-12-11 11:18:54,833 - api_automation - INFO - 开始执行测试用例: 1 - 登录-正常
+2025-12-11 11:18:54,833 - api_automation - INFO - 发送 POST 请求到 /api/login
+2025-12-11 11:18:54,836 - api_automation - INFO - ==================================================
+2025-12-11 11:18:54,836 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:54,836 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "testuser1", "password": "123456"}' -H 'Authorization: Bearer <token>' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/login
+2025-12-11 11:18:54,836 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/login
+2025-12-11 11:18:54,836 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer <token>",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:54,836 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:54,836 - api_automation - INFO - 请求JSON数据: {
+  "username": "testuser1",
+  "password": "123456"
+}
+2025-12-11 11:18:54,836 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:54,923 - api_automation - INFO - 收到响应
+2025-12-11 11:18:54,923 - api_automation - INFO - 状态码: 200
+2025-12-11 11:18:54,924 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:54 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "89",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:54,924 - api_automation - INFO - 响应体: {"success": true, "message": "登录成功", "token": "3bb7a0d595d44c52affb0cc6a2f4c566"}
+2025-12-11 11:18:54,924 - api_automation - INFO - 耗时: 0.082166秒
+2025-12-11 11:18:54,924 - api_automation - INFO - ==================================================
+2025-12-11 11:18:54,924 - api_automation - INFO - 执行状态码断言: 期望 200 实际 200
+2025-12-11 11:18:54,924 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '200'
+2025-12-11 11:18:54,924 - api_automation - INFO - 执行内容包含断言: 期望包含 '{"success": true, "message": "登录成功", "token": "3bb7a0d595d44c52affb0cc6a2f4c566"}'
+2025-12-11 11:18:54,924 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '{"success":true,"message":"登录成功","token":"3bb7a0d595d44c52affb0cc6a2f4c566"}'
+2025-12-11 11:18:54,925 - api_automation - INFO - 开始提取变量（简化格式）: 键=x=json.token
+2025-12-11 11:18:54,925 - api_automation - INFO - JSON路径提取成功: token -> 3bb7a0d595d44c52affb0cc6a2f4c566
+2025-12-11 11:18:54,925 - api_automation - INFO - 设置变量: x = 3bb7a0d595d44c52affb0cc6a2f4c566
+2025-12-11 11:18:54,926 - api_automation - INFO - 变量提取成功: x = 3bb7a0d595d44c52affb0cc6a2f4c566
+2025-12-11 11:18:54,927 - api_automation - INFO - 测试用例执行完成: 1 - 登录-正常
+2025-12-11 11:18:54,933 - api_automation - INFO - 开始执行测试用例: 2 - 登录-密码错误
+2025-12-11 11:18:54,933 - api_automation - INFO - 发送 POST 请求到 /api/login
+2025-12-11 11:18:54,935 - api_automation - INFO - ==================================================
+2025-12-11 11:18:54,935 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:54,936 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "testuser1", "password": "1234567"}' -H 'Authorization: Bearer <token>' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/login
+2025-12-11 11:18:54,936 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/login
+2025-12-11 11:18:54,936 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer <token>",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:54,936 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:54,936 - api_automation - INFO - 请求JSON数据: {
+  "username": "testuser1",
+  "password": "1234567"
+}
+2025-12-11 11:18:54,936 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:55,000 - api_automation - INFO - 收到响应
+2025-12-11 11:18:55,001 - api_automation - INFO - 状态码: 401
+2025-12-11 11:18:55,001 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:54 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "57",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:55,001 - api_automation - INFO - 响应体: {"success": false, "message": "用户名或密码错误"}
+2025-12-11 11:18:55,001 - api_automation - INFO - 耗时: 0.051879秒
+2025-12-11 11:18:55,001 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,001 - api_automation - INFO - 执行状态码断言: 期望 401 实际 401
+2025-12-11 11:18:55,001 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '401'
+2025-12-11 11:18:55,001 - api_automation - INFO - 执行内容包含断言: 期望包含 '{"success": false, "message": "用户名或密码错误"}'
+2025-12-11 11:18:55,001 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '{"success":false,"message":"用户名或密码错误"}'
+2025-12-11 11:18:55,004 - api_automation - INFO - 测试用例执行完成: 2 - 登录-密码错误
+2025-12-11 11:18:55,009 - api_automation - INFO - 开始执行测试用例: 3 - 登录-密码含特殊字符
+2025-12-11 11:18:55,009 - api_automation - INFO - 发送 POST 请求到 /api/login
+2025-12-11 11:18:55,011 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,011 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:55,011 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "testuser1", "password": ".*-*/*-"}' -H 'Authorization: Bearer <token>' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/login
+2025-12-11 11:18:55,011 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/login
+2025-12-11 11:18:55,011 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer <token>",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:55,011 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:55,011 - api_automation - INFO - 请求JSON数据: {
+  "username": "testuser1",
+  "password": ".*-*/*-"
+}
+2025-12-11 11:18:55,011 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:55,173 - api_automation - INFO - 收到响应
+2025-12-11 11:18:55,173 - api_automation - INFO - 状态码: 401
+2025-12-11 11:18:55,173 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:54 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "57",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:55,173 - api_automation - INFO - 响应体: {"success": false, "message": "用户名或密码错误"}
+2025-12-11 11:18:55,173 - api_automation - INFO - 耗时: 0.145032秒
+2025-12-11 11:18:55,173 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,173 - api_automation - INFO - 执行状态码断言: 期望 401 实际 401
+2025-12-11 11:18:55,173 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '401'
+2025-12-11 11:18:55,173 - api_automation - INFO - 执行内容包含断言: 期望包含 '{"success": false, "message": "用户名或密码错误"}'
+2025-12-11 11:18:55,173 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '{"success":false,"message":"用户名或密码错误"}'
+2025-12-11 11:18:55,174 - api_automation - INFO - 测试用例执行完成: 3 - 登录-密码含特殊字符
+2025-12-11 11:18:55,181 - api_automation - INFO - 开始执行测试用例: 4 - 登录-密码为空
+2025-12-11 11:18:55,181 - api_automation - INFO - 发送 POST 请求到 /api/login
+2025-12-11 11:18:55,186 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,186 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:55,186 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "testuser1", "password": ""}' -H 'Authorization: Bearer <token>' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/login
+2025-12-11 11:18:55,186 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/login
+2025-12-11 11:18:55,186 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer <token>",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:55,186 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:55,187 - api_automation - INFO - 请求JSON数据: {
+  "username": "testuser1",
+  "password": ""
+}
+2025-12-11 11:18:55,187 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:55,230 - api_automation - INFO - 收到响应
+2025-12-11 11:18:55,231 - api_automation - INFO - 状态码: 400
+2025-12-11 11:18:55,231 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:54 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "57",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:55,231 - api_automation - INFO - 响应体: {"success": false, "message": "用户名或密码为空"}
+2025-12-11 11:18:55,231 - api_automation - INFO - 耗时: 0.032242秒
+2025-12-11 11:18:55,231 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,231 - api_automation - INFO - 执行状态码断言: 期望 400 实际 400
+2025-12-11 11:18:55,231 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '400'
+2025-12-11 11:18:55,231 - api_automation - INFO - 执行内容包含断言: 期望包含 '{"success": false, "message": "用户名或密码为空"}'
+2025-12-11 11:18:55,231 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '{"success":false,"message":"用户名或密码为空"}'
+2025-12-11 11:18:55,232 - api_automation - INFO - 测试用例执行完成: 4 - 登录-密码为空
+2025-12-11 11:18:55,236 - api_automation - INFO - 开始执行测试用例: 5 - 登录-用户名错误
+2025-12-11 11:18:55,236 - api_automation - INFO - 发送 POST 请求到 /api/login
+2025-12-11 11:18:55,238 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,238 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:55,238 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "testuser12", "password": "123456"}' -H 'Authorization: Bearer <token>' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/login
+2025-12-11 11:18:55,238 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/login
+2025-12-11 11:18:55,238 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer <token>",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:55,239 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:55,239 - api_automation - INFO - 请求JSON数据: {
+  "username": "testuser12",
+  "password": "123456"
+}
+2025-12-11 11:18:55,239 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:55,289 - api_automation - INFO - 收到响应
+2025-12-11 11:18:55,289 - api_automation - INFO - 状态码: 401
+2025-12-11 11:18:55,289 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:55 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "57",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:55,289 - api_automation - INFO - 响应体: {"success": false, "message": "用户名或密码错误"}
+2025-12-11 11:18:55,289 - api_automation - INFO - 耗时: 0.033241秒
+2025-12-11 11:18:55,289 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,289 - api_automation - INFO - 执行状态码断言: 期望 401 实际 401
+2025-12-11 11:18:55,289 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '401'
+2025-12-11 11:18:55,289 - api_automation - INFO - 执行内容包含断言: 期望包含 '{"success": false, "message": "用户名或密码错误"}'
+2025-12-11 11:18:55,289 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '{"success":false,"message":"用户名或密码错误"}'
+2025-12-11 11:18:55,290 - api_automation - INFO - 测试用例执行完成: 5 - 登录-用户名错误
+2025-12-11 11:18:55,295 - api_automation - INFO - 开始执行测试用例: 6 - 登录-用户名为特殊字符
+2025-12-11 11:18:55,295 - api_automation - INFO - 发送 POST 请求到 /api/login
+2025-12-11 11:18:55,297 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,297 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:55,297 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "/-*/-*", "password": "123456"}' -H 'Authorization: Bearer <token>' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/login
+2025-12-11 11:18:55,297 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/login
+2025-12-11 11:18:55,297 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer <token>",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:55,297 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:55,297 - api_automation - INFO - 请求JSON数据: {
+  "username": "/-*/-*",
+  "password": "123456"
+}
+2025-12-11 11:18:55,297 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:55,336 - api_automation - INFO - 收到响应
+2025-12-11 11:18:55,336 - api_automation - INFO - 状态码: 401
+2025-12-11 11:18:55,337 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:55 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "57",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:55,337 - api_automation - INFO - 响应体: {"success": false, "message": "用户名或密码错误"}
+2025-12-11 11:18:55,337 - api_automation - INFO - 耗时: 0.029389秒
+2025-12-11 11:18:55,337 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,337 - api_automation - INFO - 执行状态码断言: 期望 401 实际 401
+2025-12-11 11:18:55,337 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '401'
+2025-12-11 11:18:55,337 - api_automation - INFO - 执行内容包含断言: 期望包含 '{"success": false, "message": "用户名或密码错误"}'
+2025-12-11 11:18:55,337 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '{"success":false,"message":"用户名或密码错误"}'
+2025-12-11 11:18:55,338 - api_automation - INFO - 测试用例执行完成: 6 - 登录-用户名为特殊字符
+2025-12-11 11:18:55,341 - api_automation - INFO - 开始执行测试用例: 7 - 登录-用户名为空
+2025-12-11 11:18:55,342 - api_automation - INFO - 发送 POST 请求到 /api/login
+2025-12-11 11:18:55,346 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,346 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:55,346 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "", "password": "123456"}' -H 'Authorization: Bearer <token>' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/login
+2025-12-11 11:18:55,346 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/login
+2025-12-11 11:18:55,346 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer <token>",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:55,346 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:55,346 - api_automation - INFO - 请求JSON数据: {
+  "username": "",
+  "password": "123456"
+}
+2025-12-11 11:18:55,346 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:55,387 - api_automation - INFO - 收到响应
+2025-12-11 11:18:55,387 - api_automation - INFO - 状态码: 400
+2025-12-11 11:18:55,387 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:55 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "57",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:55,387 - api_automation - INFO - 响应体: {"success": false, "message": "用户名或密码为空"}
+2025-12-11 11:18:55,387 - api_automation - INFO - 耗时: 0.02781秒
+2025-12-11 11:18:55,387 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,387 - api_automation - INFO - 执行状态码断言: 期望 400 实际 400
+2025-12-11 11:18:55,387 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '400'
+2025-12-11 11:18:55,387 - api_automation - INFO - 执行内容包含断言: 期望包含 '{"success": false, "message": "用户名或密码为空"}'
+2025-12-11 11:18:55,387 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '{"success":false,"message":"用户名或密码为空"}'
+2025-12-11 11:18:55,388 - api_automation - INFO - 测试用例执行完成: 7 - 登录-用户名为空
+2025-12-11 11:18:55,393 - api_automation - INFO - 开始执行测试用例: 8 - 登录-用户名和密码都为空
+2025-12-11 11:18:55,393 - api_automation - INFO - 发送 POST 请求到 /api/login
+2025-12-11 11:18:55,395 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,395 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:55,395 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "", "password": ""}' -H 'Authorization: Bearer <token>' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/login
+2025-12-11 11:18:55,395 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/login
+2025-12-11 11:18:55,395 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer <token>",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:55,395 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:55,395 - api_automation - INFO - 请求JSON数据: {
+  "username": "",
+  "password": ""
+}
+2025-12-11 11:18:55,395 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:55,433 - api_automation - INFO - 收到响应
+2025-12-11 11:18:55,433 - api_automation - INFO - 状态码: 400
+2025-12-11 11:18:55,433 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:55 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "57",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:55,433 - api_automation - INFO - 响应体: {"success": false, "message": "用户名或密码为空"}
+2025-12-11 11:18:55,433 - api_automation - INFO - 耗时: 0.027395秒
+2025-12-11 11:18:55,434 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,434 - api_automation - INFO - 执行状态码断言: 期望 400 实际 400
+2025-12-11 11:18:55,434 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '400'
+2025-12-11 11:18:55,434 - api_automation - INFO - 执行内容包含断言: 期望包含 '{"success": false, "message": "用户名或密码为空"}'
+2025-12-11 11:18:55,434 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '{"success":false,"message":"用户名或密码为空"}'
+2025-12-11 11:18:55,434 - api_automation - INFO - 测试用例执行完成: 8 - 登录-用户名和密码都为空
+2025-12-11 11:18:55,440 - api_automation - INFO - 开始执行测试用例: 9 - 添加地址
+2025-12-11 11:18:55,440 - api_automation - INFO - 发送 POST 请求到 /api/address/add
+2025-12-11 11:18:55,443 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,443 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:55,443 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "testuser1", "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": 1}' -H 'Authorization: Bearer 3bb7a0d595d44c52affb0cc6a2f4c566' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/address/add
+2025-12-11 11:18:55,443 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/address/add
+2025-12-11 11:18:55,443 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer 3bb7a0d595d44c52affb0cc6a2f4c566",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:55,444 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:55,444 - api_automation - INFO - 请求JSON数据: {
+  "username": "testuser1",
+  "name": "张三",
+  "phone": "13800138000",
+  "province": "广东省",
+  "city": "深圳市",
+  "district": "南山区",
+  "detail": "科技园路1号",
+  "is_default": 1
+}
+2025-12-11 11:18:55,444 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:55,576 - api_automation - INFO - 收到响应
+2025-12-11 11:18:55,576 - api_automation - INFO - 状态码: 201
+2025-12-11 11:18:55,576 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:55 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "70",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:55,576 - api_automation - INFO - 响应体: {"success": true, "message": "地址添加成功", "address_id": 7935}
+2025-12-11 11:18:55,576 - api_automation - INFO - 耗时: 0.126152秒
+2025-12-11 11:18:55,577 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,577 - api_automation - INFO - 执行状态码断言: 期望 201 实际 201
+2025-12-11 11:18:55,577 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '201'
+2025-12-11 11:18:55,577 - api_automation - INFO - 开始提取变量（简化格式）: 键=y=json.address_id
+2025-12-11 11:18:55,577 - api_automation - INFO - JSON路径提取成功: address_id -> 7935
+2025-12-11 11:18:55,577 - api_automation - INFO - 设置变量: y = 7935
+2025-12-11 11:18:55,578 - api_automation - INFO - 变量提取成功: y = 7935
+2025-12-11 11:18:55,579 - api_automation - INFO - 测试用例执行完成: 9 - 添加地址
+2025-12-11 11:18:55,584 - api_automation - INFO - 开始执行测试用例: 10 - 删除地址
+2025-12-11 11:18:55,584 - api_automation - INFO - 发送 POST 请求到 /api/address/delete
+2025-12-11 11:18:55,587 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,587 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:55,587 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "testuser1", "address_id": 7935}' -H 'Authorization: Bearer 3bb7a0d595d44c52affb0cc6a2f4c566' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/address/delete
+2025-12-11 11:18:55,587 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/address/delete
+2025-12-11 11:18:55,587 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer 3bb7a0d595d44c52affb0cc6a2f4c566",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:55,587 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:55,587 - api_automation - INFO - 请求JSON数据: {
+  "username": "testuser1",
+  "address_id": 7935
+}
+2025-12-11 11:18:55,587 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:55,683 - api_automation - INFO - 收到响应
+2025-12-11 11:18:55,684 - api_automation - INFO - 状态码: 200
+2025-12-11 11:18:55,684 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:55 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "50",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:55,684 - api_automation - INFO - 响应体: {"success": true, "message": "地址删除成功"}
+2025-12-11 11:18:55,684 - api_automation - INFO - 耗时: 0.085972秒
+2025-12-11 11:18:55,684 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,684 - api_automation - INFO - 执行状态码断言: 期望 200 实际 200
+2025-12-11 11:18:55,684 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '200'
+2025-12-11 11:18:55,685 - api_automation - INFO - 测试用例执行完成: 10 - 删除地址
+2025-12-11 11:18:55,689 - api_automation - INFO - 开始执行测试用例: 11 - 添加地址
+2025-12-11 11:18:55,690 - api_automation - INFO - 发送 POST 请求到 /api/address/add
+2025-12-11 11:18:55,692 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,692 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:55,692 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "testuser1", "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": 1}' -H 'Authorization: Bearer 3bb7a0d595d44c52affb0cc6a2f4c566' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/address/add
+2025-12-11 11:18:55,692 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/address/add
+2025-12-11 11:18:55,692 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer 3bb7a0d595d44c52affb0cc6a2f4c566",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:55,692 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:55,692 - api_automation - INFO - 请求JSON数据: {
+  "username": "testuser1",
+  "name": "张三",
+  "phone": "13800138000",
+  "province": "广东省",
+  "city": "深圳市",
+  "district": "南山区",
+  "detail": "科技园路1号",
+  "is_default": 1
+}
+2025-12-11 11:18:55,692 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:55,765 - api_automation - INFO - 收到响应
+2025-12-11 11:18:55,766 - api_automation - INFO - 状态码: 201
+2025-12-11 11:18:55,766 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:55 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "70",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:55,766 - api_automation - INFO - 响应体: {"success": true, "message": "地址添加成功", "address_id": 7936}
+2025-12-11 11:18:55,766 - api_automation - INFO - 耗时: 0.070591秒
+2025-12-11 11:18:55,766 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,766 - api_automation - INFO - 执行状态码断言: 期望 201 实际 201
+2025-12-11 11:18:55,766 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '201'
+2025-12-11 11:18:55,766 - api_automation - INFO - 开始提取变量（简化格式）: 键=z=json.address_id
+2025-12-11 11:18:55,766 - api_automation - INFO - JSON路径提取成功: address_id -> 7936
+2025-12-11 11:18:55,766 - api_automation - INFO - 设置变量: z = 7936
+2025-12-11 11:18:55,767 - api_automation - INFO - 变量提取成功: z = 7936
+2025-12-11 11:18:55,767 - api_automation - INFO - 测试用例执行完成: 11 - 添加地址
+2025-12-11 11:18:55,775 - api_automation - INFO - 开始执行测试用例: 12 - 更新地址
+2025-12-11 11:18:55,776 - api_automation - INFO - 发送 POST 请求到 /api/address/update
+2025-12-11 11:18:55,778 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,778 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:55,778 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "testuser1", "address_id": 7936, "name": "李四", "phone": "13900139000"}' -H 'Authorization: Bearer 3bb7a0d595d44c52affb0cc6a2f4c566' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/address/update
+2025-12-11 11:18:55,778 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/address/update
+2025-12-11 11:18:55,779 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer 3bb7a0d595d44c52affb0cc6a2f4c566",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:55,779 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:55,779 - api_automation - INFO - 请求JSON数据: {
+  "username": "testuser1",
+  "address_id": 7936,
+  "name": "李四",
+  "phone": "13900139000"
+}
+2025-12-11 11:18:55,779 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:55,899 - api_automation - INFO - 收到响应
+2025-12-11 11:18:55,900 - api_automation - INFO - 状态码: 200
+2025-12-11 11:18:55,900 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:55 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "50",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:55,900 - api_automation - INFO - 响应体: {"success": true, "message": "地址更新成功"}
+2025-12-11 11:18:55,900 - api_automation - INFO - 耗时: 0.103927秒
+2025-12-11 11:18:55,900 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,900 - api_automation - INFO - 执行状态码断言: 期望 200 实际 200
+2025-12-11 11:18:55,900 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '200'
+2025-12-11 11:18:55,901 - api_automation - INFO - 测试用例执行完成: 12 - 更新地址
+2025-12-11 11:18:55,907 - api_automation - INFO - 开始执行测试用例: 13 - 查询地址列表
+2025-12-11 11:18:55,908 - api_automation - INFO - 发送 POST 请求到 /api/address/list
+2025-12-11 11:18:55,910 - api_automation - INFO - ==================================================
+2025-12-11 11:18:55,910 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:55,910 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "testuser1"}' -H 'Authorization: Bearer 3bb7a0d595d44c52affb0cc6a2f4c566' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/address/list
+2025-12-11 11:18:55,910 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/address/list
+2025-12-11 11:18:55,910 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer 3bb7a0d595d44c52affb0cc6a2f4c566",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:55,910 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:55,910 - api_automation - INFO - 请求JSON数据: {
+  "username": "testuser1"
+}
+2025-12-11 11:18:55,911 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:56,005 - api_automation - INFO - 收到响应
+2025-12-11 11:18:56,005 - api_automation - INFO - 状态码: 200
+2025-12-11 11:18:56,005 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:55 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "42389",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:56,005 - api_automation - INFO - 响应体: {"success": true, "message": "查询成功", "data": [{"id": 7936, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": true, "created_at": "2025-12-11 03:18:55", "updated_at": "2025-12-11 03:18:55"}, {"id": 7930, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:37:43", "updated_at": "2025-12-11 02:37:43"}, {"id": 7932, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:37:43", "updated_at": "2025-12-11 02:37:43"}, {"id": 7928, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:37:42", "updated_at": "2025-12-11 02:37:42"}, {"id": 7926, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:36:09", "updated_at": "2025-12-11 02:36:09"}, {"id": 7922, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:36:08", "updated_at": "2025-12-11 02:36:08"}, {"id": 7924, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:36:08", "updated_at": "2025-12-11 02:36:08"}, {"id": 7920, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:39", "updated_at": "2025-12-11 02:35:40"}, {"id": 7918, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:35", "updated_at": "2025-12-11 02:35:35"}, {"id": 7916, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:34", "updated_at": "2025-12-11 02:35:34"}, {"id": 7912, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:33", "updated_at": "2025-12-11 02:35:33"}, {"id": 7914, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:33", "updated_at": "2025-12-11 02:35:33"}, {"id": 7908, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:31", "updated_at": "2025-12-11 02:35:32"}, {"id": 7910, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:32", "updated_at": "2025-12-11 02:35:32"}, {"id": 7906, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:31", "updated_at": "2025-12-11 02:35:31"}, {"id": 7902, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:08", "updated_at": "2025-12-11 02:35:08"}, {"id": 7904, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:08", "updated_at": "2025-12-11 02:35:08"}, {"id": 7898, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:07", "updated_at": "2025-12-11 02:35:07"}, {"id": 7900, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:07", "updated_at": "2025-12-11 02:35:07"}, {"id": 7894, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:05", "updated_at": "2025-12-11 02:35:06"}, {"id": 7896, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:06", "updated_at": "2025-12-11 02:35:06"}, {"id": 7890, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:04", "updated_at": "2025-12-11 02:35:05"}, {"id": 7892, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:35:05", "updated_at": "2025-12-11 02:35:05"}, {"id": 7888, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:34:11", "updated_at": "2025-12-11 02:34:11"}, {"id": 7886, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:33:59", "updated_at": "2025-12-11 02:33:59"}, {"id": 7884, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:33:36", "updated_at": "2025-12-11 02:33:36"}, {"id": 7882, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-11 02:32:50", "updated_at": "2025-12-11 02:32:50"}, {"id": 6653, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:50", "updated_at": "2025-12-10 09:51:50"}, {"id": 6649, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:49", "updated_at": "2025-12-10 09:51:49"}, {"id": 6651, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:49", "updated_at": "2025-12-10 09:51:49"}, {"id": 6645, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:48", "updated_at": "2025-12-10 09:51:48"}, {"id": 6647, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:48", "updated_at": "2025-12-10 09:51:48"}, {"id": 6641, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:47", "updated_at": "2025-12-10 09:51:47"}, {"id": 6643, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:47", "updated_at": "2025-12-10 09:51:47"}, {"id": 6639, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:46", "updated_at": "2025-12-10 09:51:46"}, {"id": 6637, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:06", "updated_at": "2025-12-10 09:51:06"}, {"id": 6633, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:05", "updated_at": "2025-12-10 09:51:05"}, {"id": 6635, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:05", "updated_at": "2025-12-10 09:51:05"}, {"id": 6631, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:04", "updated_at": "2025-12-10 09:51:04"}, {"id": 6629, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:03", "updated_at": "2025-12-10 09:51:03"}, {"id": 6627, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:02", "updated_at": "2025-12-10 09:51:02"}, {"id": 6625, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:01", "updated_at": "2025-12-10 09:51:01"}, {"id": 6623, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:51:00", "updated_at": "2025-12-10 09:51:00"}, {"id": 6621, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:49:34", "updated_at": "2025-12-10 09:49:34"}, {"id": 6619, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:47:24", "updated_at": "2025-12-10 09:47:24"}, {"id": 6617, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:46:40", "updated_at": "2025-12-10 09:46:40"}, {"id": 6615, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:45:05", "updated_at": "2025-12-10 09:45:05"}, {"id": 6613, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:44:43", "updated_at": "2025-12-10 09:44:43"}, {"id": 6611, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:44:33", "updated_at": "2025-12-10 09:44:33"}, {"id": 6609, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:44:17", "updated_at": "2025-12-10 09:44:17"}, {"id": 6607, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:41:40", "updated_at": "2025-12-10 09:41:40"}, {"id": 6605, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:39:45", "updated_at": "2025-12-10 09:39:45"}, {"id": 6603, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:36:54", "updated_at": "2025-12-10 09:36:54"}, {"id": 6601, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:36:38", "updated_at": "2025-12-10 09:36:38"}, {"id": 6599, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:35:45", "updated_at": "2025-12-10 09:35:45"}, {"id": 6597, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:35:39", "updated_at": "2025-12-10 09:35:39"}, {"id": 6595, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:34:57", "updated_at": "2025-12-10 09:34:57"}, {"id": 6593, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:32:29", "updated_at": "2025-12-10 09:32:29"}, {"id": 6591, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:31:42", "updated_at": "2025-12-10 09:31:42"}, {"id": 6589, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:23:47", "updated_at": "2025-12-10 09:23:47"}, {"id": 6587, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:23:24", "updated_at": "2025-12-10 09:23:24"}, {"id": 6585, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:21:44", "updated_at": "2025-12-10 09:21:45"}, {"id": 6583, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:20:27", "updated_at": "2025-12-10 09:20:27"}, {"id": 6581, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:20:12", "updated_at": "2025-12-10 09:20:12"}, {"id": 6579, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:19:13", "updated_at": "2025-12-10 09:19:13"}, {"id": 6577, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:19:12", "updated_at": "2025-12-10 09:19:12"}, {"id": 6575, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:19:11", "updated_at": "2025-12-10 09:19:11"}, {"id": 6573, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:19:05", "updated_at": "2025-12-10 09:19:05"}, {"id": 6571, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:19:04", "updated_at": "2025-12-10 09:19:04"}, {"id": 6569, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:19:03", "updated_at": "2025-12-10 09:19:03"}, {"id": 6567, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:15:46", "updated_at": "2025-12-10 09:15:47"}, {"id": 6565, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:15:46", "updated_at": "2025-12-10 09:15:46"}, {"id": 6563, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:15:45", "updated_at": "2025-12-10 09:15:45"}, {"id": 6559, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:15:37", "updated_at": "2025-12-10 09:15:37"}, {"id": 6561, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:15:37", "updated_at": "2025-12-10 09:15:37"}, {"id": 6557, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:15:36", "updated_at": "2025-12-10 09:15:36"}, {"id": 6555, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:15:19", "updated_at": "2025-12-10 09:15:19"}, {"id": 6553, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:15:02", "updated_at": "2025-12-10 09:15:02"}, {"id": 6551, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:09:46", "updated_at": "2025-12-10 09:09:46"}, {"id": 6549, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 09:08:44", "updated_at": "2025-12-10 09:08:44"}, {"id": 6545, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:44:56", "updated_at": "2025-12-10 08:44:56"}, {"id": 6543, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:44:25", "updated_at": "2025-12-10 08:44:25"}, {"id": 6541, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:43:36", "updated_at": "2025-12-10 08:43:36"}, {"id": 6539, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:42:51", "updated_at": "2025-12-10 08:42:53"}, {"id": 6537, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:41:24", "updated_at": "2025-12-10 08:41:26"}, {"id": 6535, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:39:55", "updated_at": "2025-12-10 08:39:55"}, {"id": 6533, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:38:39", "updated_at": "2025-12-10 08:38:39"}, {"id": 6531, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:38:33", "updated_at": "2025-12-10 08:38:33"}, {"id": 6529, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:37:47", "updated_at": "2025-12-10 08:37:47"}, {"id": 6526, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:36:36", "updated_at": "2025-12-10 08:36:36"}, {"id": 6524, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:34:39", "updated_at": "2025-12-10 08:34:39"}, {"id": 6522, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:34:27", "updated_at": "2025-12-10 08:34:27"}, {"id": 6518, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:33:14", "updated_at": "2025-12-10 08:33:14"}, {"id": 6517, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:31:22", "updated_at": "2025-12-10 08:31:22"}, {"id": 6516, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:31:17", "updated_at": "2025-12-10 08:31:17"}, {"id": 6515, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:30:30", "updated_at": "2025-12-10 08:30:30"}, {"id": 6514, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:30:16", "updated_at": "2025-12-10 08:30:16"}, {"id": 6513, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:29:56", "updated_at": "2025-12-10 08:29:56"}, {"id": 6512, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:29:52", "updated_at": "2025-12-10 08:29:52"}, {"id": 6511, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:28:54", "updated_at": "2025-12-10 08:28:54"}, {"id": 6510, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:28:28", "updated_at": "2025-12-10 08:28:28"}, {"id": 6509, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:27:14", "updated_at": "2025-12-10 08:27:14"}, {"id": 6508, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:27:09", "updated_at": "2025-12-10 08:27:09"}, {"id": 6507, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:26:57", "updated_at": "2025-12-10 08:26:57"}, {"id": 6506, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:24:50", "updated_at": "2025-12-10 08:24:50"}, {"id": 6505, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:24:18", "updated_at": "2025-12-10 08:24:18"}, {"id": 6504, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:24:14", "updated_at": "2025-12-10 08:24:14"}, {"id": 6503, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 08:23:55", "updated_at": "2025-12-10 08:23:55"}, {"id": 6385, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 07:16:08", "updated_at": "2025-12-10 07:16:08"}, {"id": 6384, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 07:16:05", "updated_at": "2025-12-10 07:16:05"}, {"id": 6383, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 07:13:34", "updated_at": "2025-12-10 07:13:34"}, {"id": 6382, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 07:08:33", "updated_at": "2025-12-10 07:08:33"}, {"id": 6381, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 06:56:14", "updated_at": "2025-12-10 06:56:14"}, {"id": 6380, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 06:02:27", "updated_at": "2025-12-10 06:02:27"}, {"id": 6378, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 06:00:53", "updated_at": "2025-12-10 06:00:53"}, {"id": 6376, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:59:08", "updated_at": "2025-12-10 05:59:09"}, {"id": 6374, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:58:49", "updated_at": "2025-12-10 05:58:49"}, {"id": 6372, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:57:58", "updated_at": "2025-12-10 05:57:58"}, {"id": 6369, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:57:21", "updated_at": "2025-12-10 05:57:21"}, {"id": 6370, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:57:21", "updated_at": "2025-12-10 05:57:21"}, {"id": 6366, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:57:18", "updated_at": "2025-12-10 05:57:18"}, {"id": 6364, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:52:01", "updated_at": "2025-12-10 05:52:01"}, {"id": 6362, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:48:13", "updated_at": "2025-12-10 05:48:13"}, {"id": 6359, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:39:17", "updated_at": "2025-12-10 05:43:24"}, {"id": 6358, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:38:43", "updated_at": "2025-12-10 05:38:43"}, {"id": 6357, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:37:38", "updated_at": "2025-12-10 05:37:38"}, {"id": 6356, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:36:04", "updated_at": "2025-12-10 05:36:04"}, {"id": 6355, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:34:26", "updated_at": "2025-12-10 05:34:26"}, {"id": 6353, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:32:47", "updated_at": "2025-12-10 05:32:47"}, {"id": 6352, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:32:38", "updated_at": "2025-12-10 05:32:38"}, {"id": 6351, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:31:57", "updated_at": "2025-12-10 05:31:57"}, {"id": 6350, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:31:34", "updated_at": "2025-12-10 05:31:34"}, {"id": 6349, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 05:04:18", "updated_at": "2025-12-10 05:04:18"}, {"id": 6348, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-10 03:56:16", "updated_at": "2025-12-10 05:02:07"}, {"id": 5109, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-09 07:01:06", "updated_at": "2025-12-09 07:01:07"}, {"id": 4717, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-09 02:02:59", "updated_at": "2025-12-09 02:02:59"}, {"id": 4718, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-09 02:02:59", "updated_at": "2025-12-09 02:02:59"}, {"id": 4716, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-09 02:02:58", "updated_at": "2025-12-09 02:02:58"}, {"id": 4715, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-09 02:02:33", "updated_at": "2025-12-09 02:02:33"}, {"id": 4706, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-08 09:36:58", "updated_at": "2025-12-08 09:36:58"}, {"id": 4699, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-08 07:27:20", "updated_at": "2025-12-08 07:28:01"}, {"id": 4697, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-08 07:26:13", "updated_at": "2025-12-08 07:26:13"}, {"id": 4593, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-12-02 06:29:46", "updated_at": "2025-12-02 06:29:55"}, {"id": 3816, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 09:56:49", "updated_at": "2025-11-27 09:56:49"}, {"id": 3814, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 09:55:45", "updated_at": "2025-11-27 09:55:48"}, {"id": 3811, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 09:51:56", "updated_at": "2025-11-27 09:51:56"}, {"id": 3777, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 09:10:59", "updated_at": "2025-11-27 09:10:59"}, {"id": 3775, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 09:10:57", "updated_at": "2025-11-27 09:10:58"}, {"id": 3773, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 09:10:56", "updated_at": "2025-11-27 09:10:56"}, {"id": 3771, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 09:03:33", "updated_at": "2025-11-27 09:03:33"}, {"id": 3769, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 09:03:31", "updated_at": "2025-11-27 09:03:31"}, {"id": 3767, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 09:03:29", "updated_at": "2025-11-27 09:03:30"}, {"id": 3765, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 08:56:02", "updated_at": "2025-11-27 08:56:02"}, {"id": 3764, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 07:52:39", "updated_at": "2025-11-27 07:52:42"}, {"id": 3761, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 07:08:23", "updated_at": "2025-11-27 07:08:23"}, {"id": 3759, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 07:07:43", "updated_at": "2025-11-27 07:07:43"}, {"id": 3758, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 07:06:03", "updated_at": "2025-11-27 07:06:03"}, {"id": 3755, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 06:55:08", "updated_at": "2025-11-27 06:55:53"}, {"id": 3753, "name": "李四", "phone": "13900139000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 06:54:31", "updated_at": "2025-11-27 06:54:35"}, {"id": 3749, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 06:44:16", "updated_at": "2025-11-27 06:44:16"}, {"id": 3748, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 06:44:13", "updated_at": "2025-11-27 06:44:13"}, {"id": 3747, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 06:38:29", "updated_at": "2025-11-27 06:38:29"}, {"id": 3746, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 06:37:54", "updated_at": "2025-11-27 06:37:54"}, {"id": 3745, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 06:37:32", "updated_at": "2025-11-27 06:37:32"}, {"id": 3744, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 06:36:28", "updated_at": "2025-11-27 06:36:28"}, {"id": 3743, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 06:34:15", "updated_at": "2025-11-27 06:34:15"}, {"id": 3742, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 06:32:30", "updated_at": "2025-11-27 06:32:30"}, {"id": 3741, "name": "张三", "phone": "13800138000", "province": "广东省", "city": "深圳市", "district": "南山区", "detail": "科技园路1号", "is_default": false, "created_at": "2025-11-27 06:31:19", "updated_at": "2025-11-27 06:31:19"}]}
+2025-12-11 11:18:56,006 - api_automation - INFO - 耗时: 0.068005秒
+2025-12-11 11:18:56,006 - api_automation - INFO - ==================================================
+2025-12-11 11:18:56,006 - api_automation - INFO - 执行状态码断言: 期望 200 实际 200
+2025-12-11 11:18:56,006 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '200'
+2025-12-11 11:18:56,006 - api_automation - INFO - 测试用例执行完成: 13 - 查询地址列表
+2025-12-11 11:18:56,015 - api_automation - INFO - 开始执行测试用例: 14 - 设置默认地址
+2025-12-11 11:18:56,015 - api_automation - INFO - 发送 POST 请求到 /api/address/set_default
+2025-12-11 11:18:56,017 - api_automation - INFO - ==================================================
+2025-12-11 11:18:56,017 - api_automation - INFO - 请求方法: POST
+2025-12-11 11:18:56,017 - api_automation - INFO - Curl命令: curl -X POST --data-raw '{"username": "testuser1", "address_id": 7936}' -H 'Authorization: Bearer 3bb7a0d595d44c52affb0cc6a2f4c566' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/address/set_default
+2025-12-11 11:18:56,017 - api_automation - INFO - 请求URL: http://192.168.31.130:6666/api/address/set_default
+2025-12-11 11:18:56,017 - api_automation - INFO - 请求头: {
+  "Authorization": "Bearer 3bb7a0d595d44c52affb0cc6a2f4c566",
+  "Content-Type": "application/json"
+}
+2025-12-11 11:18:56,017 - api_automation - INFO - 通过content-type检查到为json类型，请求开始发送
+2025-12-11 11:18:56,017 - api_automation - INFO - 请求JSON数据: {
+  "username": "testuser1",
+  "address_id": 7936
+}
+2025-12-11 11:18:56,017 - api_automation - INFO - ------------------------------
+2025-12-11 11:18:56,107 - api_automation - INFO - 收到响应
+2025-12-11 11:18:56,107 - api_automation - INFO - 状态码: 200
+2025-12-11 11:18:56,107 - api_automation - INFO - 响应头: {
+  "Server": "Werkzeug/3.1.3 Python/3.9.2",
+  "Date": "Thu, 11 Dec 2025 03:18:55 GMT",
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Length": "56",
+  "Access-Control-Allow-Origin": "*",
+  "Connection": "close"
+}
+2025-12-11 11:18:56,107 - api_automation - INFO - 响应体: {"success": true, "message": "默认地址设置成功"}
+2025-12-11 11:18:56,107 - api_automation - INFO - 耗时: 0.069108秒
+2025-12-11 11:18:56,107 - api_automation - INFO - ==================================================
+2025-12-11 11:18:56,107 - api_automation - INFO - 执行状态码断言: 期望 200 实际 200
+2025-12-11 11:18:56,107 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '200'
+2025-12-11 11:18:56,107 - api_automation - INFO - 执行内容包含断言: 期望包含 '{"success": true, "message": "默认地址设置成功"}'
+2025-12-11 11:18:56,107 - api_automation - INFO - 断言成功: 响应内容包含标准化后的 '{"success":true,"message":"默认地址设置成功"}'
+2025-12-11 11:18:56,108 - api_automation - INFO - 测试用例执行完成: 14 - 设置默认地址
+2025-12-11 11:18:56,272 - api_automation - INFO - 测试执行完成
+2025-12-11 11:18:56,272 - api_automation - INFO - 测试执行完成，退出码: 0
+2025-12-11 11:18:56,272 - api_automation - INFO - 测试执行完成，将生成HTML报告
+2025-12-11 11:18:56,273 - api_automation - INFO - 生成HTML格式的Allure报告
+2025-12-11 11:18:56,273 - api_automation - INFO - 执行命令: allure generate ./reports/allure_reports -o ./reports/html --clean
+2025-12-11 11:18:56,273 - api_automation - INFO - ['allure', 'generate', './reports/allure_reports', '-o', './reports/html', '--clean']
+2025-12-11 11:18:56,273 - api_automation - INFO - 当前操作系统为Windows，使用shell=True
+2025-12-11 11:18:58,321 - api_automation - INFO - HTML报告生成成功，路径: ./reports/html
+2025-12-11 11:18:58,325 - api_automation - INFO - 总计执行用例数: 14, 通过: 14, 失败: 0, 跳过: 0, 错误: 0

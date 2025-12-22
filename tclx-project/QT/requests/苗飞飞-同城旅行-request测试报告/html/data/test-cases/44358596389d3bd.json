@@ -1,0 +1,231 @@
+{
+  "uid" : "44358596389d3bd",
+  "name" : "test_api_case[3 - 查询订单-订单号为空]",
+  "fullName" : "testcases.test_api_excel_driver.TestAllDrivers#test_api_case",
+  "historyId" : "807091f689ecbdef42ea8cf9033e0546",
+  "time" : {
+    "start" : 1765422192437,
+    "stop" : 1765422192923,
+    "duration" : 486
+  },
+  "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+  "descriptionHtml" : "<pre><code>    利用执行器执行用例\n\n    Args:\n        case (dict): 测试用例数据\n        request_handler: 请求处理器fixture\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "request_handler",
+    "time" : {
+      "start" : 1765422188589,
+      "stop" : 1765422188590,
+      "duration" : 1
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "data_handler",
+    "time" : {
+      "start" : 1765422188590,
+      "stop" : 1765422188590,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "clear_data_handler",
+    "time" : {
+      "start" : 1765422192437,
+      "stop" : 1765422192437,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers",
+    "time" : {
+      "start" : 1765422192437,
+      "stop" : 1765422192437,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "执行用例: 3 - 查询订单-订单号为空",
+      "time" : {
+        "start" : 1765422192437,
+        "stop" : 1765422192923,
+        "duration" : 486
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "8dd250eb9abf3167",
+        "name" : "Curl命令",
+        "source" : "8dd250eb9abf3167.txt",
+        "type" : "text/plain",
+        "size" : 86
+      }, {
+        "uid" : "b6ddc2c42d16898b",
+        "name" : "请求URL",
+        "source" : "b6ddc2c42d16898b.txt",
+        "type" : "text/plain",
+        "size" : 64
+      }, {
+        "uid" : "75159844f90f4974",
+        "name" : "响应状态码",
+        "source" : "75159844f90f4974.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "eb529038f944acf3",
+        "name" : "响应头",
+        "source" : "eb529038f944acf3.json",
+        "type" : "application/json",
+        "size" : 593
+      }, {
+        "uid" : "858d2ca8e61d35b5",
+        "name" : "响应体",
+        "source" : "858d2ca8e61d35b5.txt",
+        "type" : "text/plain",
+        "size" : 22
+      }, {
+        "uid" : "7e50ed0f8d2e2104",
+        "name" : "提取变量: z",
+        "source" : "7e50ed0f8d2e2104.txt",
+        "type" : "text/plain",
+        "size" : 1
+      }, {
+        "uid" : "78b52aba7234766a",
+        "name" : "当前变量",
+        "source" : "78b52aba7234766a.json",
+        "type" : "application/json",
+        "size" : 14
+      } ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "attachmentsCount" : 7,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ {
+      "uid" : "c587e8a032b2a358",
+      "name" : "log",
+      "source" : "c587e8a032b2a358.txt",
+      "type" : "text/plain",
+      "size" : 2895
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 1,
+    "hasContent" : true,
+    "attachmentsCount" : 8,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ {
+    "name" : "clear_data_handler::0",
+    "time" : {
+      "start" : 1765422192924,
+      "stop" : 1765422192924,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers::0",
+    "time" : {
+      "start" : 1765422192924,
+      "stop" : 1765422192924,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "story",
+    "value" : "Excel测试用例执行"
+  }, {
+    "name" : "feature",
+    "value" : "API接口测试"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases"
+  }, {
+    "name" : "suite",
+    "value" : "test_api_excel_driver"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestAllDrivers"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-TO4CVT2"
+  }, {
+    "name" : "thread",
+    "value" : "9908-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.test_api_excel_driver"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case",
+    "value" : "{'case_id': '3', 'case_name': '查询订单-订单号为空', 'method': 'GET', 'url': 'https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test1', 'headers': '{}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"orderno\": \" \"\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': 'z=json.orderno', 'save_var_name': '', 'validate': ''}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "44358596389d3bd.json",
+  "parameterValues" : [ "{'case_id': '3', 'case_name': '查询订单-订单号为空', 'method': 'GET', 'url': 'https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test1', 'headers': '{}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"orderno\": \" \"\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': 'z=json.orderno', 'save_var_name': '', 'validate': ''}" ]
+}

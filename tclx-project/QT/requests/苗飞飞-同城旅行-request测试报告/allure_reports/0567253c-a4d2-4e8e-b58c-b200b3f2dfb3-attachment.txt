@@ -1,0 +1,1 @@
+curl -X POST --data-raw '{"guestName": "....*/-"}' -H 'Content-Type: application/json' https://www.ly.com/tapi/v2/checkguestname

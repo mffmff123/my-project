@@ -1,0 +1,1 @@
+curl -X POST --data-raw '{"username": "testuser1", "address_id": 7936}' -H 'Authorization: Bearer 3bb7a0d595d44c52affb0cc6a2f4c566' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/address/set_default

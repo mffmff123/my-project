@@ -1,0 +1,231 @@
+{
+  "uid" : "627498fddcd7218a",
+  "name" : "test_api_case[2 - 测试]",
+  "fullName" : "testcases.test_api_excel_driver.TestAllDrivers#test_api_case",
+  "historyId" : "bea63c33237326b703cf32b769ee2523",
+  "time" : {
+    "start" : 1765422192308,
+    "stop" : 1765422192432,
+    "duration" : 124
+  },
+  "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+  "descriptionHtml" : "<pre><code>    利用执行器执行用例\n\n    Args:\n        case (dict): 测试用例数据\n        request_handler: 请求处理器fixture\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "request_handler",
+    "time" : {
+      "start" : 1765422188589,
+      "stop" : 1765422188590,
+      "duration" : 1
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "data_handler",
+    "time" : {
+      "start" : 1765422188590,
+      "stop" : 1765422188590,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "clear_data_handler",
+    "time" : {
+      "start" : 1765422192308,
+      "stop" : 1765422192308,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers",
+    "time" : {
+      "start" : 1765422192308,
+      "stop" : 1765422192308,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "执行用例: 2 - 测试",
+      "time" : {
+        "start" : 1765422192308,
+        "stop" : 1765422192432,
+        "duration" : 124
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "57e80053104b632b",
+        "name" : "Curl命令",
+        "source" : "57e80053104b632b.txt",
+        "type" : "text/plain",
+        "size" : 883
+      }, {
+        "uid" : "ba53cd7e6c5183c5",
+        "name" : "请求URL",
+        "source" : "ba53cd7e6c5183c5.txt",
+        "type" : "text/plain",
+        "size" : 55
+      }, {
+        "uid" : "8cad5029cc66fb88",
+        "name" : "请求头",
+        "source" : "8cad5029cc66fb88.json",
+        "type" : "application/json",
+        "size" : 844
+      }, {
+        "uid" : "54d0f2b0471b5126",
+        "name" : "响应状态码",
+        "source" : "54d0f2b0471b5126.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "516c968f2f67458a",
+        "name" : "响应头",
+        "source" : "516c968f2f67458a.json",
+        "type" : "application/json",
+        "size" : 1167
+      }, {
+        "uid" : "7d2982dfffc790c1",
+        "name" : "响应体",
+        "source" : "7d2982dfffc790c1.txt",
+        "type" : "text/plain",
+        "size" : 1033
+      }, {
+        "uid" : "7d7040262948a3f9",
+        "name" : "当前变量",
+        "source" : "7d7040262948a3f9.json",
+        "type" : "application/json",
+        "size" : 26
+      } ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "attachmentsCount" : 7,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ {
+      "uid" : "cbeab8d449c8d42b",
+      "name" : "log",
+      "source" : "cbeab8d449c8d42b.txt",
+      "type" : "text/plain",
+      "size" : 7513
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 1,
+    "hasContent" : true,
+    "attachmentsCount" : 8,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers::0",
+    "time" : {
+      "start" : 1765422192433,
+      "stop" : 1765422192433,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "clear_data_handler::0",
+    "time" : {
+      "start" : 1765422192434,
+      "stop" : 1765422192434,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "story",
+    "value" : "Excel测试用例执行"
+  }, {
+    "name" : "feature",
+    "value" : "API接口测试"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases"
+  }, {
+    "name" : "suite",
+    "value" : "test_api_excel_driver"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestAllDrivers"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-TO4CVT2"
+  }, {
+    "name" : "thread",
+    "value" : "9908-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.test_api_excel_driver"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case",
+    "value" : "{'case_id': '2', 'case_name': '测试', 'method': 'GET', 'url': 'https://www.ly.com/tapi/orderflow?orderno={{z}}', 'headers': '{\"Accept\":\"application/json, text/plain, */*\",\"Accept-Language\":\"zh-CN,zh;q=0.9\",\"Connection\":\"keep-alive\",\"Referer\":\"https://www.ly.com/hotel/orderdetail?orderno=100673961181&adultsNumber=1\",\"Sec-Fetch-Dest\":\"empty\",\"Sec-Fetch-Mode\":\"cors\",\"Sec-Fetch-Site\":\"same-origin\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\",\"appfrom\":\"16\",\"deviceid\":\"a36607af-5214-4e27-af0d-cda540e49f00\",\"lang\":\"zh-cn\",\"pageName\":\"orderdetail\",\"sec-ch-ua\":\"\",\"sec-ch-ua-mobile\":\"?0\",\"sec-ch-ua-platform\":\"Windows\",\"sectoken\":\"PCM^11ExF5xGpXbtRfBZeMR-bCbiDzAtKZWHWd9SKo8ltzZeOyno-z-r5oGLYWeoiyZ0y13iHHqX51g9YDO6RxDh2z8Q**\",\"timeZone\":\"8\",\"tmapi-client\":\"tpc\",\"traceid\":\"45364116-9fac-45ef-ab70-f8800bde1dc1\"}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"orderFlowDetails\": [\\n            {\\n                \"opTime\": \"2025-12-08 17:32\",\\n                \"opDesc\": \"您提交了订单，请等待系统审核\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-08 17:32\",\\n                \"opDesc\": \"您的订单信息已经通知酒店；请等待酒店确认\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-08 17:32\",\\n                \"opDesc\": \"您的预订信息酒店正在处理中，预计在2025-12-08 18:02前通知您处理结果。\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-08 17:32\",\\n                \"opDesc\": \"酒店已确认您的房间预订成功\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-09 03:00\",\\n                \"opDesc\": \"酒店通知：您未如约入住，点击入住反馈通知我们实际入住信息\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-09 09:33\",\\n                \"opDesc\": \"我们已经收到了您的入住反馈预计将在48小时之内与酒店核实\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-09 09:33\",\\n                \"opDesc\": \"您未如约入住酒店\"\\n            }\\n        ]\\n    },\\n    \"errorMessage\": \"\",\\n    \"errorCode\": \"\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"getOrderFlowDetail\": 19,\\n                \"aspectAddTraceLogTime\": 0,\\n                \"translate\": 0\\n            },\\n            \"total\": 20,\\n            \"count\": {\\n                \"getOrderFlowDetail\": 1,\\n                \"aspectAddTraceLogTime\": 1,\\n                \"translate\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 795\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "627498fddcd7218a.json",
+  "parameterValues" : [ "{'case_id': '2', 'case_name': '测试', 'method': 'GET', 'url': 'https://www.ly.com/tapi/orderflow?orderno={{z}}', 'headers': '{\"Accept\":\"application/json, text/plain, */*\",\"Accept-Language\":\"zh-CN,zh;q=0.9\",\"Connection\":\"keep-alive\",\"Referer\":\"https://www.ly.com/hotel/orderdetail?orderno=100673961181&adultsNumber=1\",\"Sec-Fetch-Dest\":\"empty\",\"Sec-Fetch-Mode\":\"cors\",\"Sec-Fetch-Site\":\"same-origin\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\",\"appfrom\":\"16\",\"deviceid\":\"a36607af-5214-4e27-af0d-cda540e49f00\",\"lang\":\"zh-cn\",\"pageName\":\"orderdetail\",\"sec-ch-ua\":\"\",\"sec-ch-ua-mobile\":\"?0\",\"sec-ch-ua-platform\":\"Windows\",\"sectoken\":\"PCM^11ExF5xGpXbtRfBZeMR-bCbiDzAtKZWHWd9SKo8ltzZeOyno-z-r5oGLYWeoiyZ0y13iHHqX51g9YDO6RxDh2z8Q**\",\"timeZone\":\"8\",\"tmapi-client\":\"tpc\",\"traceid\":\"45364116-9fac-45ef-ab70-f8800bde1dc1\"}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"orderFlowDetails\": [\\n            {\\n                \"opTime\": \"2025-12-08 17:32\",\\n                \"opDesc\": \"您提交了订单，请等待系统审核\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-08 17:32\",\\n                \"opDesc\": \"您的订单信息已经通知酒店；请等待酒店确认\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-08 17:32\",\\n                \"opDesc\": \"您的预订信息酒店正在处理中，预计在2025-12-08 18:02前通知您处理结果。\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-08 17:32\",\\n                \"opDesc\": \"酒店已确认您的房间预订成功\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-09 03:00\",\\n                \"opDesc\": \"酒店通知：您未如约入住，点击入住反馈通知我们实际入住信息\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-09 09:33\",\\n                \"opDesc\": \"我们已经收到了您的入住反馈预计将在48小时之内与酒店核实\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-09 09:33\",\\n                \"opDesc\": \"您未如约入住酒店\"\\n            }\\n        ]\\n    },\\n    \"errorMessage\": \"\",\\n    \"errorCode\": \"\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"getOrderFlowDetail\": 19,\\n                \"aspectAddTraceLogTime\": 0,\\n                \"translate\": 0\\n            },\\n            \"total\": 20,\\n            \"count\": {\\n                \"getOrderFlowDetail\": 1,\\n                \"aspectAddTraceLogTime\": 1,\\n                \"translate\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 795\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+}

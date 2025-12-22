@@ -1,0 +1,79 @@
+INFO     api_automation:test_executor.py:28 开始执行测试用例: 8 - 测试特殊字符
+INFO     api_automation:test_executor.py:92 发送 POST 请求到 /tapi/v2/checkguestname
+INFO     api_automation:request_handler.py:163 ==================================================
+INFO     api_automation:request_handler.py:164 请求方法: POST
+INFO     api_automation:request_handler.py:165 Curl命令: curl -X POST --data-raw '{"guestName": "....*/-"}' -H 'Content-Type: application/json' https://www.ly.com/tapi/v2/checkguestname
+INFO     api_automation:request_handler.py:166 请求URL: https://www.ly.com/tapi/v2/checkguestname
+INFO     api_automation:request_handler.py:167 请求头: {
+  "Content-Type": "application/json"
+}
+INFO     api_automation:request_handler.py:173 通过content-type检查到为json类型，请求开始发送
+INFO     api_automation:request_handler.py:175 请求JSON数据: {
+  "guestName": "....*/-"
+}
+INFO     api_automation:request_handler.py:206 ------------------------------
+INFO     api_automation:request_handler.py:229 收到响应
+INFO     api_automation:request_handler.py:230 状态码: 200
+INFO     api_automation:request_handler.py:231 响应头: {
+  "Server": "volc-dcdn",
+  "Content-Type": "application/json;charset=UTF-8",
+  "Transfer-Encoding": "chunked",
+  "Connection": "keep-alive",
+  "Date": "Thu, 11 Dec 2025 03:03:09 GMT",
+  "Vary": "Accept-Encoding",
+  "x-tefe-result": "1",
+  "x-tefe-action": "2",
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "POST,GET,OPTIONS",
+  "Access-Control-Max-Age": "86400",
+  "Access-Control-Allow-Headers": "Content-Type,Authorization,X-Requested-With,appfrom,deviceid,h-env,h-os,timezone,tmapi-client,traceid,sectoken,misToken,user-dun,pageName,pagePlacement",
+  "X-Robots-Tag": "noindex",
+  "Set-Cookie": "JSESSIONID=64246DBB140BA058655EB6563759655B;path=/;HttpOnly",
+  "Janus-ConfigId": "68b55e137f79100001fde0d6",
+  "p3p": "CP=\"IDC DSP COR ADM DEVi TAIi PSA PSD IVAi IVDi CONi HIS OUR IND CNT\"",
+  "Janus-addr": "MTIwLjI0NS4yMi4xNDk=",
+  "Content-Encoding": "gzip",
+  "via": "n111-013-153-087.bdcdn-bjcm.ToB",
+  "x-request-ip": "120.245.22.149",
+  "x-tt-trace-tag": "id=5",
+  "x-dsa-trace-id": "17654221894fee7ea76665dcca10743eab63eee4b1",
+  "X-Dsa-Origin-Status": "200",
+  "server-timing": "cdn-cache;desc=MISS, origin;dur=112, edge;dur=0"
+}
+INFO     api_automation:request_handler.py:232 响应体: {"data":{"payable":false,"retcode":2,"retdesc":"请使用真实姓名"},"errorMessage":"请使用真实姓名","errorCode":"2","meta":{"cost":{"sub":{"aspectAddTraceLogTime":0,"checkGuestNameValid":8},"total":24,"count":{"aspectAddTraceLogTime":1,"checkGuestNameValid":1}},"size":{"outer":141},"useCache":{"all":0}},"oriLangTextList":null,"error":false}
+INFO     api_automation:request_handler.py:233 耗时: 0.142177秒
+INFO     api_automation:request_handler.py:234 ==================================================
+INFO     api_automation:test_executor.py:113 执行状态码断言: 期望 200 实际 200
+INFO     api_automation:assert_handler.py:149 断言成功: JSON内容深度匹配（已忽略动态字段）
+INFO     api_automation:test_executor.py:130 执行内容包含断言: 期望包含 '{
+    "data": {
+        "payable": false,
+        "retcode": 2,
+        "retdesc": "请使用真实姓名"
+    },
+    "errorMessage": "请使用真实姓名",
+    "errorCode": "2",
+    "meta": {
+        "cost": {
+            "sub": {
+                "aspectAddTraceLogTime": 0,
+                "checkGuestNameValid": 7
+            },
+            "total": 10,
+            "count": {
+                "aspectAddTraceLogTime": 1,
+                "checkGuestNameValid": 1
+            }
+        },
+        "size": {
+            "outer": 141
+        },
+        "useCache": {
+            "all": 0
+        }
+    },
+    "oriLangTextList": null,
+    "error": false
+}'
+INFO     api_automation:assert_handler.py:149 断言成功: JSON内容深度匹配（已忽略动态字段）
+INFO     api_automation:test_executor.py:280 测试用例执行完成: 8 - 测试特殊字符

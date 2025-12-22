@@ -1,0 +1,130 @@
+{
+	"info": {
+		"_postman_id": "5dc751a2-f3fb-439b-8944-7e23ee54d1e6",
+		"name": "同城",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "27867725"
+	},
+	"item": [
+		{
+			"name": "入住人姓名",
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {}
+			},
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "tmapi-client",
+						"value": "tpc"
+					},
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "lang",
+						"value": "zh-cn"
+					},
+					{
+						"key": "Referer",
+						"value": "https://www.ly.com/hotel/book?hotelid=90101771&uniqueid=90101771:0044:64724125:0_0_0_00%2300:1&roomid=0044&rateplanid=64724125&ismj=1&checkindate=2025-10-31&checkoutdate=2025-11-01&mroomid=0002&drvtype=0&goodsuniqueid=93450192A44A64724125A0A00ae83dae17557b08e61f896231aa587&isclockhotel=false&adultsNumber=1&childrenAges=&maJiaId=0_0_0_00%2300_d26ed2bdb2bb3173dd1e622a532520ae%2622:58:36&prc=401&cury=RMB&dataKey=transferData_1761922721224"
+					},
+					{
+						"key": "timeZone",
+						"value": "8"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"140\", \"Not=A?Brand\";v=\"24\", \"Google Chrome\";v=\"140\""
+					},
+					{
+						"key": "sectoken",
+						"value": "PCM^11ExF5xGpXbtRfBZeMR-bCbiDzAtKZWHWd9SKo8ltzZeOyno-z-r5oGLYWeoiyZ0y13iHHqX51g9YDO6RxDh2z8Q**"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					},
+					{
+						"key": "deviceid",
+						"value": "a36607af-5214-4e27-af0d-cda540e49f00"
+					},
+					{
+						"key": "pageName",
+						"value": "book"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "traceid",
+						"value": "d63d521b-cb52-46b0-8585-28a437b82507"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "appfrom",
+						"value": "16"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"guestName\":\"{{guestName}}\",\"cacheKey\":\"bookinfo_5482c2b8-4ea6-47ea-80b7-a3752d54ff8c\"}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://www.ly.com/tapi/v2/checkguestname",
+					"protocol": "https",
+					"host": [
+						"www",
+						"ly",
+						"com"
+					],
+					"path": [
+						"tapi",
+						"v2",
+						"checkguestname"
+					]
+				},
+				"description": "Generated from cURL: curl 'https://www.ly.com/tapi/v2/checkguestname' \\\r\n  -H 'tmapi-client: tpc' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"' \\\r\n  -H 'lang: zh-cn' \\\r\n  -H 'Referer: https://www.ly.com/hotel/book?hotelid=90101771&uniqueid=90101771:0044:64724125:0_0_0_00%2300:1&roomid=0044&rateplanid=64724125&ismj=1&checkindate=2025-10-31&checkoutdate=2025-11-01&mroomid=0002&drvtype=0&goodsuniqueid=93450192A44A64724125A0A00ae83dae17557b08e61f896231aa587&isclockhotel=false&adultsNumber=1&childrenAges=&maJiaId=0_0_0_00%2300_d26ed2bdb2bb3173dd1e622a532520ae%2622:58:36&prc=401&cury=RMB&dataKey=transferData_1761922721224' \\\r\n  -H 'timeZone: 8' \\\r\n  -H 'sec-ch-ua: \"Chromium\";v=\"140\", \"Not=A?Brand\";v=\"24\", \"Google Chrome\";v=\"140\"' \\\r\n  -H 'sectoken: PCM^11ExF5xGpXbtRfBZeMR-bCbiDzAtKZWHWd9SKo8ltzZeOyno-z-r5oGLYWeoiyZ0y13iHHqX51g9YDO6RxDh2z8Q**' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'deviceid: a36607af-5214-4e27-af0d-cda540e49f00' \\\r\n  -H 'pageName: book' \\\r\n  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36' \\\r\n  -H 'Accept: application/json, text/plain, */*' \\\r\n  -H 'traceid: d63d521b-cb52-46b0-8585-28a437b82507' \\\r\n  -H 'Content-Type: application/json' \\\r\n  -H 'appfrom: 16' \\\r\n  --data-raw '{\"guestName\":\"试试\",\"cacheKey\":\"bookinfo_5b1b8aff-797d-4e05-b1b9-cb0fb10e5747\"}'"
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	]
+}

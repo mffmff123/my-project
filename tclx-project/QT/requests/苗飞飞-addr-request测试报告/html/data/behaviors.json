@@ -1,0 +1,195 @@
+{
+  "uid" : "b1a8273437954620fa374b796ffaacdd",
+  "name" : "behaviors",
+  "children" : [ {
+    "name" : "API接口测试",
+    "children" : [ {
+      "name" : "Excel测试用例执行",
+      "children" : [ {
+        "name" : "test_api_case[1 - 登录-正常]",
+        "uid" : "db68182159b6528b",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423134833,
+          "stop" : 1765423134928,
+          "duration" : 95
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '1', 'case_name': '登录-正常', 'method': 'POST', 'url': '/api/login', 'headers': '｛\"Authorization\": \"Bearer <token>\",\"Content-Type\": \"application/json\"｝', 'params': '', 'body': '{\"username\":\"testuser1\",\"password\":\"123456\"}', 'expected_status': '200', 'expected_content': '{\"success\": true, \"message\": \"登录成功\", \"token\": \"3bb7a0d595d44c52affb0cc6a2f4c566\"}', 'json_path': '', 'expected_json_value': '', 'extract_key': 'x=json.token', 'save_var_name': '', 'validate': ''}" ]
+      }, {
+        "name" : "test_api_case[2 - 登录-密码错误]",
+        "uid" : "190d93a0cddb009d",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423134934,
+          "stop" : 1765423135004,
+          "duration" : 70
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '2', 'case_name': '登录-密码错误', 'method': 'POST', 'url': '/api/login', 'headers': '｛\"Authorization\": \"Bearer <token>\",\"Content-Type\": \"application/json\"｝', 'params': '', 'body': '{\"username\":\"testuser1\",\"password\":\"1234567\"}', 'expected_status': '401', 'expected_content': '{\"success\": false, \"message\": \"用户名或密码错误\"}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+      }, {
+        "name" : "test_api_case[3 - 登录-密码含特殊字符]",
+        "uid" : "3170d5531190d0c2",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423135009,
+          "stop" : 1765423135174,
+          "duration" : 165
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '3', 'case_name': '登录-密码含特殊字符', 'method': 'POST', 'url': '/api/login', 'headers': '｛\"Authorization\": \"Bearer <token>\",\"Content-Type\": \"application/json\"｝', 'params': '', 'body': '{\"username\":\"testuser1\",\"password\":\".*-*/*-\"}', 'expected_status': '401', 'expected_content': '{\"success\": false, \"message\": \"用户名或密码错误\"}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+      }, {
+        "name" : "test_api_case[4 - 登录-密码为空]",
+        "uid" : "bcfe332e7faa91b8",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423135181,
+          "stop" : 1765423135233,
+          "duration" : 52
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '4', 'case_name': '登录-密码为空', 'method': 'POST', 'url': '/api/login', 'headers': '｛\"Authorization\": \"Bearer <token>\",\"Content-Type\": \"application/json\"｝', 'params': '', 'body': '{\"username\":\"testuser1\",\"password\":\"\"}', 'expected_status': '400', 'expected_content': '{\"success\": false, \"message\": \"用户名或密码为空\"}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+      }, {
+        "name" : "test_api_case[5 - 登录-用户名错误]",
+        "uid" : "8be041981c0feb28",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423135236,
+          "stop" : 1765423135290,
+          "duration" : 54
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '5', 'case_name': '登录-用户名错误', 'method': 'POST', 'url': '/api/login', 'headers': '｛\"Authorization\": \"Bearer <token>\",\"Content-Type\": \"application/json\"｝', 'params': '', 'body': '{\"username\":\"testuser12\",\"password\":\"123456\"}', 'expected_status': '401', 'expected_content': '{\"success\": false, \"message\": \"用户名或密码错误\"}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+      }, {
+        "name" : "test_api_case[6 - 登录-用户名为特殊字符]",
+        "uid" : "4eb7129c1bb0327b",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423135295,
+          "stop" : 1765423135339,
+          "duration" : 44
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '6', 'case_name': '登录-用户名为特殊字符', 'method': 'POST', 'url': '/api/login', 'headers': '｛\"Authorization\": \"Bearer <token>\",\"Content-Type\": \"application/json\"｝', 'params': '', 'body': '{\"username\":\"/-*/-*\",\"password\":\"123456\"}', 'expected_status': '401', 'expected_content': '{\"success\": false, \"message\": \"用户名或密码错误\"}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+      }, {
+        "name" : "test_api_case[7 - 登录-用户名为空]",
+        "uid" : "89b71dde3fdf84a3",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423135342,
+          "stop" : 1765423135389,
+          "duration" : 47
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '7', 'case_name': '登录-用户名为空', 'method': 'POST', 'url': '/api/login', 'headers': '｛\"Authorization\": \"Bearer <token>\",\"Content-Type\": \"application/json\"｝', 'params': '', 'body': '{\"username\":\"\",\"password\":\"123456\"}', 'expected_status': '400', 'expected_content': '{\"success\": false, \"message\": \"用户名或密码为空\"}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+      }, {
+        "name" : "test_api_case[8 - 登录-用户名和密码都为空]",
+        "uid" : "53a1f7f1da0ffbd4",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423135393,
+          "stop" : 1765423135436,
+          "duration" : 43
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '8', 'case_name': '登录-用户名和密码都为空', 'method': 'POST', 'url': '/api/login', 'headers': '｛\"Authorization\": \"Bearer <token>\",\"Content-Type\": \"application/json\"｝', 'params': '', 'body': '{\"username\":\"\",\"password\":\"\"}', 'expected_status': '400', 'expected_content': '{\"success\": false, \"message\": \"用户名或密码为空\"}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+      }, {
+        "name" : "test_api_case[9 - 添加地址]",
+        "uid" : "1c77cac6eab78d85",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423135441,
+          "stop" : 1765423135579,
+          "duration" : 138
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '9', 'case_name': '添加地址', 'method': 'POST', 'url': '/api/address/add', 'headers': '｛\"Authorization\":\"Bearer {{x}}\",\"Content-Type\":\"application/json\"｝', 'params': '', 'body': '{\\n    \"username\":\"testuser1\",\\n    \"name\":\"张三\",\\n    \"phone\":\"13800138000\",\\n    \"province\":\"广东省\",\\n    \"city\":\"深圳市\",\\n    \"district\":\"南山区\",\\n    \"detail\":\"科技园路1号\",\\n    \"is_default\":1\\n  }', 'expected_status': '201', 'expected_content': '', 'json_path': '', 'expected_json_value': '', 'extract_key': 'y=json.address_id', 'save_var_name': '', 'validate': '{\"message\": \"地址添加成功\"}'}" ]
+      }, {
+        "name" : "test_api_case[10 - 删除地址]",
+        "uid" : "eb7d489f5c7c6bcc",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423135585,
+          "stop" : 1765423135686,
+          "duration" : 101
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '10', 'case_name': '删除地址', 'method': 'POST', 'url': '/api/address/delete', 'headers': '｛\"Authorization\": \"Bearer {{x}}\",\"Content-Type\": \"application/json\"｝', 'params': '', 'body': '{\\n    \"username\": \"testuser1\",\\n    \"address_id\": {{y}}\\n  }', 'expected_status': '200', 'expected_content': '', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+      }, {
+        "name" : "test_api_case[11 - 添加地址]",
+        "uid" : "2f47da51d5901149",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423135690,
+          "stop" : 1765423135769,
+          "duration" : 79
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '11', 'case_name': '添加地址', 'method': 'POST', 'url': '/api/address/add', 'headers': '｛\"Authorization\":\"Bearer {{x}}\",\"Content-Type\":\"application/json\"｝', 'params': '', 'body': '{\\n    \"username\":\"testuser1\",\\n    \"name\":\"张三\",\\n    \"phone\":\"13800138000\",\\n    \"province\":\"广东省\",\\n    \"city\":\"深圳市\",\\n    \"district\":\"南山区\",\\n    \"detail\":\"科技园路1号\",\\n    \"is_default\":1\\n  }', 'expected_status': '201', 'expected_content': '', 'json_path': '', 'expected_json_value': '', 'extract_key': 'z=json.address_id', 'save_var_name': '', 'validate': '{\"message\": \"地址添加成功\"}'}" ]
+      }, {
+        "name" : "test_api_case[12 - 更新地址]",
+        "uid" : "259d984acfabfd07",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423135775,
+          "stop" : 1765423135902,
+          "duration" : 127
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '12', 'case_name': '更新地址', 'method': 'POST', 'url': '/api/address/update', 'headers': '｛\"Authorization\":\"Bearer {{x}}\",\"Content-Type\":\"application/json\"｝', 'params': '', 'body': '{\\n    \"username\": \"testuser1\",\\n    \"address_id\": {{z}},\\n    \"name\": \"李四\",\\n    \"phone\": \"13900139000\"\\n  }', 'expected_status': '200', 'expected_content': '', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+      }, {
+        "name" : "test_api_case[13 - 查询地址列表]",
+        "uid" : "dd99790a4a64c554",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423135908,
+          "stop" : 1765423136008,
+          "duration" : 100
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '13', 'case_name': '查询地址列表', 'method': 'POST', 'url': '/api/address/list', 'headers': '｛\"Authorization\":\"Bearer {{x}}\",\"Content-Type\":\"application/json\"｝', 'params': '', 'body': '{\\n    \"username\": \"testuser1\"\\n  }', 'expected_status': '200', 'expected_content': '', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': '{\"success\": true, \"message\": \"查询成功\"}'}" ]
+      }, {
+        "name" : "test_api_case[14 - 设置默认地址]",
+        "uid" : "12100e9160ce26d8",
+        "parentUid" : "cc62b85d8964cb088abcedfd51795db8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765423136016,
+          "stop" : 1765423136109,
+          "duration" : 93
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'case_id': '14', 'case_name': '设置默认地址', 'method': 'POST', 'url': '/api/address/set_default', 'headers': '｛\"Authorization\":\"Bearer {{x}}\",\"Content-Type\":\"application/json\"｝', 'params': '', 'body': '{\\n    \"username\": \"testuser1\",\\n    \"address_id\": {{z}}\\n  }', 'expected_status': '200', 'expected_content': '{\"success\": true, \"message\": \"默认地址设置成功\"}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+      } ],
+      "uid" : "cc62b85d8964cb088abcedfd51795db8"
+    } ],
+    "uid" : "49d4298d33ad4e5b0a66525be5cc431f"
+  } ]
+}

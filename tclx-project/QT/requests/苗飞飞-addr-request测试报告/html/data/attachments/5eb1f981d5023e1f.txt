@@ -1,0 +1,1 @@
+curl -X POST --data-raw '{"username": "", "password": ""}' -H 'Authorization: Bearer <token>' -H 'Content-Type: application/json' http://192.168.31.130:6666/api/login

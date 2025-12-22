@@ -1,0 +1,231 @@
+{
+  "uid" : "3f0ba3a3c9c84865",
+  "name" : "test_api_case[1 - 查询订单-正确订单号]",
+  "fullName" : "testcases.test_api_excel_driver.TestAllDrivers#test_api_case",
+  "historyId" : "d7cb24d04887322624ca041bfa18b41a",
+  "time" : {
+    "start" : 1765422190725,
+    "stop" : 1765422192304,
+    "duration" : 1579
+  },
+  "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+  "descriptionHtml" : "<pre><code>    利用执行器执行用例\n\n    Args:\n        case (dict): 测试用例数据\n        request_handler: 请求处理器fixture\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "request_handler",
+    "time" : {
+      "start" : 1765422188589,
+      "stop" : 1765422188590,
+      "duration" : 1
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "data_handler",
+    "time" : {
+      "start" : 1765422188590,
+      "stop" : 1765422188590,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers",
+    "time" : {
+      "start" : 1765422190725,
+      "stop" : 1765422190725,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "clear_data_handler",
+    "time" : {
+      "start" : 1765422190725,
+      "stop" : 1765422190725,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "执行用例: 1 - 查询订单-正确订单号",
+      "time" : {
+        "start" : 1765422190725,
+        "stop" : 1765422192304,
+        "duration" : 1579
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "911d54dbf75ce875",
+        "name" : "Curl命令",
+        "source" : "911d54dbf75ce875.txt",
+        "type" : "text/plain",
+        "size" : 85
+      }, {
+        "uid" : "9a5c58f9d9ba4d4d",
+        "name" : "请求URL",
+        "source" : "9a5c58f9d9ba4d4d.txt",
+        "type" : "text/plain",
+        "size" : 63
+      }, {
+        "uid" : "21df6a46ad21a13e",
+        "name" : "响应状态码",
+        "source" : "21df6a46ad21a13e.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "8af3f9c3fc882cc4",
+        "name" : "响应头",
+        "source" : "8af3f9c3fc882cc4.json",
+        "type" : "application/json",
+        "size" : 887
+      }, {
+        "uid" : "5bc3ce29a33e8b7a",
+        "name" : "响应体",
+        "source" : "5bc3ce29a33e8b7a.txt",
+        "type" : "text/plain",
+        "size" : 34
+      }, {
+        "uid" : "97c4fa5bf56d19ba",
+        "name" : "提取变量: z",
+        "source" : "97c4fa5bf56d19ba.txt",
+        "type" : "text/plain",
+        "size" : 13
+      }, {
+        "uid" : "5aad29a49174e0b",
+        "name" : "当前变量",
+        "source" : "5aad29a49174e0b.json",
+        "type" : "application/json",
+        "size" : 26
+      } ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "attachmentsCount" : 7,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ {
+      "uid" : "24b0393f0b15c721",
+      "name" : "log",
+      "source" : "24b0393f0b15c721.txt",
+      "type" : "text/plain",
+      "size" : 3246
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 1,
+    "hasContent" : true,
+    "attachmentsCount" : 8,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers::0",
+    "time" : {
+      "start" : 1765422192305,
+      "stop" : 1765422192305,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "clear_data_handler::0",
+    "time" : {
+      "start" : 1765422192306,
+      "stop" : 1765422192306,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "story",
+    "value" : "Excel测试用例执行"
+  }, {
+    "name" : "feature",
+    "value" : "API接口测试"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases"
+  }, {
+    "name" : "suite",
+    "value" : "test_api_excel_driver"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestAllDrivers"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-TO4CVT2"
+  }, {
+    "name" : "thread",
+    "value" : "9908-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.test_api_excel_driver"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case",
+    "value" : "{'case_id': '1', 'case_name': '查询订单-正确订单号', 'method': 'GET', 'url': 'https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test', 'headers': '{}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"orderno\": \"0100673961181\"\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': 'z=json.orderno', 'save_var_name': '', 'validate': ''}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "3f0ba3a3c9c84865.json",
+  "parameterValues" : [ "{'case_id': '1', 'case_name': '查询订单-正确订单号', 'method': 'GET', 'url': 'https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test', 'headers': '{}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"orderno\": \"0100673961181\"\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': 'z=json.orderno', 'save_var_name': '', 'validate': ''}" ]
+}

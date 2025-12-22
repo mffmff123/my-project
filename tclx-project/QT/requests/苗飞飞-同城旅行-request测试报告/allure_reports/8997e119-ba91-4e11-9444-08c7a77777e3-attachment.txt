@@ -1,0 +1,49 @@
+INFO     api_automation:test_executor.py:28 开始执行测试用例: 1 - 查询订单-正确订单号
+INFO     api_automation:test_executor.py:92 发送 GET 请求到 https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test
+INFO     api_automation:request_handler.py:163 ==================================================
+INFO     api_automation:request_handler.py:164 请求方法: GET
+INFO     api_automation:request_handler.py:165 Curl命令: curl -X GET --data '' https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test
+INFO     api_automation:request_handler.py:166 请求URL: https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test
+INFO     api_automation:request_handler.py:167 请求头: {
+  "Content-Type": "application/x-www-form-urlencoded"
+}
+INFO     api_automation:request_handler.py:198 通过content-type检查到为json类型，请求开始发送
+INFO     api_automation:request_handler.py:199 请求JSON数据: {}
+INFO     api_automation:request_handler.py:206 ------------------------------
+INFO     api_automation:request_handler.py:229 收到响应
+INFO     api_automation:request_handler.py:230 状态码: 200
+INFO     api_automation:request_handler.py:231 响应头: {
+  "Date": "Thu, 11 Dec 2025 03:03:12 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "34",
+  "Connection": "keep-alive",
+  "CF-RAY": "9ac1bf542f4b9d5c-HKG",
+  "x-srv-trace": "v=1;t=81775147777190f9",
+  "x-srv-span": "v=1;s=3a11c8fd4caef68c",
+  "access-control-allow-origin": "*",
+  "x-ratelimit-limit": "120",
+  "x-ratelimit-remaining": "116",
+  "x-ratelimit-reset": "1765422229",
+  "etag": "W/\"22-VogDl6sj09fAOI/OyLq7TMYB/ws\"",
+  "vary": "Accept-Encoding",
+  "x-envoy-upstream-service-time": "600",
+  "cf-cache-status": "DYNAMIC",
+  "Set-Cookie": "__cf_bm=BClMNjBWPHqGD0_I_ZtImomM3kqZeV2adJvUsuLE4ww-1765422192-1.0.1.1-TQ7YWvbfMzsaHIz7BO2cSusqaSlTx43gZiuzRXFKxK_VAsyeiUpJHEOk1cNL4Zrv4cNkP.bFtBlSLJ8kmB5VhQeyoHx7ldk1izNVR25Rx4o; path=/; expires=Thu, 11-Dec-25 03:33:12 GMT; domain=.pstmn.io; HttpOnly; Secure; SameSite=None",
+  "Server": "cloudflare"
+}
+INFO     api_automation:request_handler.py:232 响应体: {
+    "orderno": "0100673961181"
+}
+INFO     api_automation:request_handler.py:233 耗时: 1.570826秒
+INFO     api_automation:request_handler.py:234 ==================================================
+INFO     api_automation:test_executor.py:113 执行状态码断言: 期望 200 实际 200
+INFO     api_automation:assert_handler.py:149 断言成功: JSON内容深度匹配（已忽略动态字段）
+INFO     api_automation:test_executor.py:130 执行内容包含断言: 期望包含 '{
+    "orderno": "0100673961181"
+}'
+INFO     api_automation:assert_handler.py:149 断言成功: JSON内容深度匹配（已忽略动态字段）
+INFO     api_automation:test_executor.py:226 开始提取变量（简化格式）: 键=z=json.orderno
+INFO     api_automation:data_handler.py:177 JSON路径提取成功: orderno -> 0100673961181
+INFO     api_automation:data_handler.py:23 设置变量: z = 0100673961181
+INFO     api_automation:test_executor.py:258 变量提取成功: z = 0100673961181
+INFO     api_automation:test_executor.py:280 测试用例执行完成: 1 - 查询订单-正确订单号

@@ -1,0 +1,125 @@
+INFO     api_automation:test_executor.py:28 开始执行测试用例: 2 - 测试
+INFO     api_automation:test_executor.py:92 发送 GET 请求到 https://www.ly.com/tapi/orderflow?orderno=0100673961181
+INFO     api_automation:request_handler.py:163 ==================================================
+INFO     api_automation:request_handler.py:164 请求方法: GET
+INFO     api_automation:request_handler.py:165 Curl命令: curl -X GET --data '' -H 'Accept: application/json, text/plain, */*' -H 'Accept-Language: zh-CN,zh;q=0.9' -H 'Connection: keep-alive' -H 'Referer: https://www.ly.com/hotel/orderdetail?orderno=100673961181&adultsNumber=1' -H 'Sec-Fetch-Dest: empty' -H 'Sec-Fetch-Mode: cors' -H 'Sec-Fetch-Site: same-origin' -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36' -H 'appfrom: 16' -H 'deviceid: a36607af-5214-4e27-af0d-cda540e49f00' -H 'lang: zh-cn' -H 'pageName: orderdetail' -H 'sec-ch-ua: ' -H 'sec-ch-ua-mobile: ?0' -H 'sec-ch-ua-platform: Windows' -H 'sectoken: PCM^11ExF5xGpXbtRfBZeMR-bCbiDzAtKZWHWd9SKo8ltzZeOyno-z-r5oGLYWeoiyZ0y13iHHqX51g9YDO6RxDh2z8Q**' -H 'timeZone: 8' -H 'tmapi-client: tpc' -H 'traceid: 45364116-9fac-45ef-ab70-f8800bde1dc1' 'https://www.ly.com/tapi/orderflow?orderno=0100673961181'
+INFO     api_automation:request_handler.py:166 请求URL: https://www.ly.com/tapi/orderflow?orderno=0100673961181
+INFO     api_automation:request_handler.py:167 请求头: {
+  "Accept": "application/json, text/plain, */*",
+  "Accept-Language": "zh-CN,zh;q=0.9",
+  "Connection": "keep-alive",
+  "Referer": "https://www.ly.com/hotel/orderdetail?orderno=100673961181&adultsNumber=1",
+  "Sec-Fetch-Dest": "empty",
+  "Sec-Fetch-Mode": "cors",
+  "Sec-Fetch-Site": "same-origin",
+  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+  "appfrom": "16",
+  "deviceid": "a36607af-5214-4e27-af0d-cda540e49f00",
+  "lang": "zh-cn",
+  "pageName": "orderdetail",
+  "sec-ch-ua": "",
+  "sec-ch-ua-mobile": "?0",
+  "sec-ch-ua-platform": "Windows",
+  "sectoken": "PCM^11ExF5xGpXbtRfBZeMR-bCbiDzAtKZWHWd9SKo8ltzZeOyno-z-r5oGLYWeoiyZ0y13iHHqX51g9YDO6RxDh2z8Q**",
+  "timeZone": "8",
+  "tmapi-client": "tpc",
+  "traceid": "45364116-9fac-45ef-ab70-f8800bde1dc1",
+  "Content-Type": "application/x-www-form-urlencoded"
+}
+INFO     api_automation:request_handler.py:198 通过content-type检查到为json类型，请求开始发送
+INFO     api_automation:request_handler.py:199 请求JSON数据: {}
+INFO     api_automation:request_handler.py:206 ------------------------------
+INFO     api_automation:request_handler.py:229 收到响应
+INFO     api_automation:request_handler.py:230 状态码: 200
+INFO     api_automation:request_handler.py:231 响应头: {
+  "Server": "volc-dcdn",
+  "Content-Type": "application/json;charset=UTF-8",
+  "Transfer-Encoding": "chunked",
+  "Connection": "keep-alive",
+  "Date": "Thu, 11 Dec 2025 03:03:12 GMT",
+  "Vary": "Accept-Encoding",
+  "x-tefe-result": "0",
+  "x-tefe-action": "0",
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "POST,GET,OPTIONS",
+  "Access-Control-Max-Age": "86400",
+  "Access-Control-Allow-Headers": "Content-Type,Authorization,X-Requested-With,appfrom,deviceid,h-env,h-os,timezone,tmapi-client,traceid,sectoken,misToken,user-dun,pageName,pagePlacement",
+  "X-Robots-Tag": "noindex",
+  "Set-Cookie": "JSESSIONID=D9A9C678432794DAEDADD7F21C80CE08;path=/;HttpOnly",
+  "Janus-ConfigId": "68b55e137f79100001fde0d6",
+  "p3p": "CP=\"IDC DSP COR ADM DEVi TAIi PSA PSD IVAi IVDi CONi HIS OUR IND CNT\"",
+  "Janus-addr": "MTIwLjI0NS4yMi4xNDk=",
+  "Content-Encoding": "gzip",
+  "via": "n111-013-153-087.bdcdn-bjcm.ToB",
+  "x-request-ip": "120.245.22.149",
+  "x-tt-trace-tag": "id=5",
+  "x-dsa-trace-id": "17654221923637eaba406d126fd549eba4aad6509a",
+  "X-Dsa-Origin-Status": "200",
+  "server-timing": "cdn-cache;desc=MISS, origin;dur=100, edge;dur=0"
+}
+INFO     api_automation:request_handler.py:232 响应体: {"data":{"orderFlowDetails":[{"opTime":"2025-12-08 17:32","opDesc":"您提交了订单，请等待系统审核"},{"opTime":"2025-12-08 17:32","opDesc":"您的订单信息已经通知酒店；请等待酒店确认"},{"opTime":"2025-12-08 17:32","opDesc":"您的预订信息酒店正在处理中，预计在2025-12-08 18:02前通知您处理结果。"},{"opTime":"2025-12-08 17:32","opDesc":"酒店已确认您的房间预订成功"},{"opTime":"2025-12-09 03:00","opDesc":"酒店通知：您未如约入住，点击入住反馈通知我们实际入住信息"},{"opTime":"2025-12-09 09:33","opDesc":"我们已经收到了您的入住反馈预计将在48小时之内与酒店核实"},{"opTime":"2025-12-09 09:33","opDesc":"您未如约入住酒店"}]},"errorMessage":"","errorCode":"","meta":{"cost":{"sub":{"getOrderFlowDetail":8,"aspectAddTraceLogTime":0,"translate":0},"total":11,"count":{"getOrderFlowDetail":1,"aspectAddTraceLogTime":1,"translate":1}},"size":{"outer":795},"useCache":{"all":0}},"oriLangTextList":null,"error":false}
+INFO     api_automation:request_handler.py:233 耗时: 0.116945秒
+INFO     api_automation:request_handler.py:234 ==================================================
+INFO     api_automation:test_executor.py:113 执行状态码断言: 期望 200 实际 200
+INFO     api_automation:assert_handler.py:149 断言成功: JSON内容深度匹配（已忽略动态字段）
+INFO     api_automation:test_executor.py:130 执行内容包含断言: 期望包含 '{
+    "data": {
+        "orderFlowDetails": [
+            {
+                "opTime": "2025-12-08 17:32",
+                "opDesc": "您提交了订单，请等待系统审核"
+            },
+            {
+                "opTime": "2025-12-08 17:32",
+                "opDesc": "您的订单信息已经通知酒店；请等待酒店确认"
+            },
+            {
+                "opTime": "2025-12-08 17:32",
+                "opDesc": "您的预订信息酒店正在处理中，预计在2025-12-08 18:02前通知您处理结果。"
+            },
+            {
+                "opTime": "2025-12-08 17:32",
+                "opDesc": "酒店已确认您的房间预订成功"
+            },
+            {
+                "opTime": "2025-12-09 03:00",
+                "opDesc": "酒店通知：您未如约入住，点击入住反馈通知我们实际入住信息"
+            },
+            {
+                "opTime": "2025-12-09 09:33",
+                "opDesc": "我们已经收到了您的入住反馈预计将在48小时之内与酒店核实"
+            },
+            {
+                "opTime": "2025-12-09 09:33",
+                "opDesc": "您未如约入住酒店"
+            }
+        ]
+    },
+    "errorMessage": "",
+    "errorCode": "",
+    "meta": {
+        "cost": {
+            "sub": {
+                "getOrderFlowDetail": 19,
+                "aspectAddTraceLogTime": 0,
+                "translate": 0
+            },
+            "total": 20,
+            "count": {
+                "getOrderFlowDetail": 1,
+                "aspectAddTraceLogTime": 1,
+                "translate": 1
+            }
+        },
+        "size": {
+            "outer": 795
+        },
+        "useCache": {
+            "all": 0
+        }
+    },
+    "oriLangTextList": null,
+    "error": false
+}'
+INFO     api_automation:assert_handler.py:149 断言成功: JSON内容深度匹配（已忽略动态字段）
+INFO     api_automation:test_executor.py:280 测试用例执行完成: 2 - 测试

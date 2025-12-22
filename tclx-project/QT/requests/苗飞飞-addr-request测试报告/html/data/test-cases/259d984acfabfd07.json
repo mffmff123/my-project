@@ -1,0 +1,237 @@
+{
+  "uid" : "259d984acfabfd07",
+  "name" : "test_api_case[12 - 更新地址]",
+  "fullName" : "testcases.test_api_excel_driver.TestAllDrivers#test_api_case",
+  "historyId" : "f65410b1ba456b226c6e0d7c34e19386",
+  "time" : {
+    "start" : 1765423135775,
+    "stop" : 1765423135902,
+    "duration" : 127
+  },
+  "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+  "descriptionHtml" : "<pre><code>    利用执行器执行用例\n\n    Args:\n        case (dict): 测试用例数据\n        request_handler: 请求处理器fixture\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "request_handler",
+    "time" : {
+      "start" : 1765423134830,
+      "stop" : 1765423134832,
+      "duration" : 2
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "hasContent" : false,
+    "stepsCount" : 0
+  }, {
+    "name" : "data_handler",
+    "time" : {
+      "start" : 1765423134832,
+      "stop" : 1765423134832,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "hasContent" : false,
+    "stepsCount" : 0
+  }, {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers",
+    "time" : {
+      "start" : 1765423135775,
+      "stop" : 1765423135775,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "hasContent" : false,
+    "stepsCount" : 0
+  }, {
+    "name" : "clear_data_handler",
+    "time" : {
+      "start" : 1765423135775,
+      "stop" : 1765423135775,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "testStage" : {
+    "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "执行用例: 12 - 更新地址",
+      "time" : {
+        "start" : 1765423135776,
+        "stop" : 1765423135902,
+        "duration" : 126
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "e5dcbd1a8c869ac",
+        "name" : "Curl命令",
+        "source" : "e5dcbd1a8c869ac.txt",
+        "type" : "text/plain",
+        "size" : 255
+      }, {
+        "uid" : "998708bde138e75e",
+        "name" : "请求URL",
+        "source" : "998708bde138e75e.txt",
+        "type" : "text/plain",
+        "size" : 45
+      }, {
+        "uid" : "e04a63a9817a8eaa",
+        "name" : "请求头",
+        "source" : "e04a63a9817a8eaa.json",
+        "type" : "application/json",
+        "size" : 102
+      }, {
+        "uid" : "9a1e394d9fc7dd10",
+        "name" : "请求JSON数据",
+        "source" : "9a1e394d9fc7dd10.json",
+        "type" : "application/json",
+        "size" : 97
+      }, {
+        "uid" : "2da88a8012037a03",
+        "name" : "响应状态码",
+        "source" : "2da88a8012037a03.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "d18327cd6107efd0",
+        "name" : "响应头",
+        "source" : "d18327cd6107efd0.json",
+        "type" : "application/json",
+        "size" : 223
+      }, {
+        "uid" : "5c79366780eda571",
+        "name" : "响应体",
+        "source" : "5c79366780eda571.txt",
+        "type" : "text/plain",
+        "size" : 50
+      }, {
+        "uid" : "f4c30cba1b070601",
+        "name" : "当前变量",
+        "source" : "f4c30cba1b070601.json",
+        "type" : "application/json",
+        "size" : 75
+      } ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 8,
+      "hasContent" : true,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ {
+      "uid" : "e0a2572bd87a9dc9",
+      "name" : "log",
+      "source" : "e0a2572bd87a9dc9.txt",
+      "type" : "text/plain",
+      "size" : 2224
+    } ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 9,
+    "hasContent" : true,
+    "stepsCount" : 1
+  },
+  "afterStages" : [ {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers::0",
+    "time" : {
+      "start" : 1765423135903,
+      "stop" : 1765423135903,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "hasContent" : false,
+    "stepsCount" : 0
+  }, {
+    "name" : "clear_data_handler::0",
+    "time" : {
+      "start" : 1765423135904,
+      "stop" : 1765423135904,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "story",
+    "value" : "Excel测试用例执行"
+  }, {
+    "name" : "feature",
+    "value" : "API接口测试"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases"
+  }, {
+    "name" : "suite",
+    "value" : "test_api_excel_driver"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestAllDrivers"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-TO4CVT2"
+  }, {
+    "name" : "thread",
+    "value" : "9652-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.test_api_excel_driver"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case",
+    "value" : "{'case_id': '12', 'case_name': '更新地址', 'method': 'POST', 'url': '/api/address/update', 'headers': '｛\"Authorization\":\"Bearer {{x}}\",\"Content-Type\":\"application/json\"｝', 'params': '', 'body': '{\\n    \"username\": \"testuser1\",\\n    \"address_id\": {{z}},\\n    \"name\": \"李四\",\\n    \"phone\": \"13900139000\"\\n  }', 'expected_status': '200', 'expected_content': '', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "259d984acfabfd07.json",
+  "parameterValues" : [ "{'case_id': '12', 'case_name': '更新地址', 'method': 'POST', 'url': '/api/address/update', 'headers': '｛\"Authorization\":\"Bearer {{x}}\",\"Content-Type\":\"application/json\"｝', 'params': '', 'body': '{\\n    \"username\": \"testuser1\",\\n    \"address_id\": {{z}},\\n    \"name\": \"李四\",\\n    \"phone\": \"13900139000\"\\n  }', 'expected_status': '200', 'expected_content': '', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+}

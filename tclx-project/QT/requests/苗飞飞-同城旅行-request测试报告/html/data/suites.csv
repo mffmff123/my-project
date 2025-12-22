@@ -1,0 +1,127 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Thu Dec 11 11:03:10 CST 2025","Thu Dec 11 11:03:10 CST 2025","140","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[9 - 测试汉字和点的组合]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:13 CST 2025","Thu Dec 11 11:03:14 CST 2025","977","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[5 - 查询订单-错误订单号]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:09 CST 2025","Thu Dec 11 11:03:10 CST 2025","185","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[7 - 测试纯数字]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:08 CST 2025","Thu Dec 11 11:03:09 CST 2025","225","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[2 - 测试两个字]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:12 CST 2025","Thu Dec 11 11:03:12 CST 2025","486","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[3 - 查询订单-订单号为空]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:09 CST 2025","Thu Dec 11 11:03:09 CST 2025","142","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[4 - 测试四个字]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:09 CST 2025","Thu Dec 11 11:03:09 CST 2025","330","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[5 - 测试25个字]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:10 CST 2025","Thu Dec 11 11:03:10 CST 2025","147","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[8 - 测试特殊字符]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:12 CST 2025","Thu Dec 11 11:03:13 CST 2025","147","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[4 - 测试]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:09 CST 2025","Thu Dec 11 11:03:09 CST 2025","128","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[6 - 测试26个字]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:10 CST 2025","Thu Dec 11 11:03:10 CST 2025","115","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[12 - 测试汉字和英文组合]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:10 CST 2025","Thu Dec 11 11:03:10 CST 2025","125","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[11 - 测试纯英文]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:10 CST 2025","Thu Dec 11 11:03:10 CST 2025","115","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[10 - 测试汉字和数字组合]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:08 CST 2025","Thu Dec 11 11:03:08 CST 2025","306","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[1 - 测试一个字]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:14 CST 2025","Thu Dec 11 11:03:14 CST 2025","164","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[6 - 测试]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:12 CST 2025","Thu Dec 11 11:03:12 CST 2025","124","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[2 - 测试]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:09 CST 2025","Thu Dec 11 11:03:09 CST 2025","123","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[3 - 测试三个字]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "
+"passed","Thu Dec 11 11:03:10 CST 2025","Thu Dec 11 11:03:12 CST 2025","1579","testcases","test_api_excel_driver","TestAllDrivers","","","test_api_case[1 - 查询订单-正确订单号]","
+        利用执行器执行用例
+
+        Args:
+            case (dict): 测试用例数据
+            request_handler: 请求处理器fixture
+        "

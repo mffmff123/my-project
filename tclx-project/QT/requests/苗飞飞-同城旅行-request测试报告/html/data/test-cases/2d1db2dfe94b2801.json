@@ -1,0 +1,231 @@
+{
+  "uid" : "2d1db2dfe94b2801",
+  "name" : "test_api_case[2 - 测试两个字]",
+  "fullName" : "testcases.test_api_excel_driver.TestAllDrivers#test_api_case",
+  "historyId" : "9c296b337d712bbf7c31e4791065276d",
+  "time" : {
+    "start" : 1765422188901,
+    "stop" : 1765422189126,
+    "duration" : 225
+  },
+  "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+  "descriptionHtml" : "<pre><code>    利用执行器执行用例\n\n    Args:\n        case (dict): 测试用例数据\n        request_handler: 请求处理器fixture\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "request_handler",
+    "time" : {
+      "start" : 1765422188589,
+      "stop" : 1765422188590,
+      "duration" : 1
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "data_handler",
+    "time" : {
+      "start" : 1765422188590,
+      "stop" : 1765422188590,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "clear_data_handler",
+    "time" : {
+      "start" : 1765422188901,
+      "stop" : 1765422188901,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers",
+    "time" : {
+      "start" : 1765422188901,
+      "stop" : 1765422188901,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "执行用例: 2 - 测试两个字",
+      "time" : {
+        "start" : 1765422188901,
+        "stop" : 1765422189125,
+        "duration" : 224
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "d41c378196b91ab",
+        "name" : "Curl命令",
+        "source" : "d41c378196b91ab.txt",
+        "type" : "text/plain",
+        "size" : 127
+      }, {
+        "uid" : "a07d9a949c2f98e3",
+        "name" : "请求URL",
+        "source" : "a07d9a949c2f98e3.txt",
+        "type" : "text/plain",
+        "size" : 41
+      }, {
+        "uid" : "e4d987c0125a3876",
+        "name" : "请求头",
+        "source" : "e4d987c0125a3876.json",
+        "type" : "application/json",
+        "size" : 40
+      }, {
+        "uid" : "61eeaa3f45bf724d",
+        "name" : "请求JSON数据",
+        "source" : "61eeaa3f45bf724d.json",
+        "type" : "application/json",
+        "size" : 27
+      }, {
+        "uid" : "8db5c0b24c7c12e0",
+        "name" : "响应状态码",
+        "source" : "8db5c0b24c7c12e0.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "9d617bd1bd6334c4",
+        "name" : "响应头",
+        "source" : "9d617bd1bd6334c4.json",
+        "type" : "application/json",
+        "size" : 1166
+      }, {
+        "uid" : "d5e13339e71e66b6",
+        "name" : "响应体",
+        "source" : "d5e13339e71e66b6.txt",
+        "type" : "text/plain",
+        "size" : 309
+      } ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "attachmentsCount" : 7,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ {
+      "uid" : "5f442b111dd08e2b",
+      "name" : "log",
+      "source" : "5f442b111dd08e2b.txt",
+      "type" : "text/plain",
+      "size" : 4030
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 1,
+    "hasContent" : true,
+    "attachmentsCount" : 8,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers::0",
+    "time" : {
+      "start" : 1765422189126,
+      "stop" : 1765422189126,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "clear_data_handler::0",
+    "time" : {
+      "start" : 1765422189127,
+      "stop" : 1765422189127,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "story",
+    "value" : "Excel测试用例执行"
+  }, {
+    "name" : "feature",
+    "value" : "API接口测试"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases"
+  }, {
+    "name" : "suite",
+    "value" : "test_api_excel_driver"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestAllDrivers"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-TO4CVT2"
+  }, {
+    "name" : "thread",
+    "value" : "9908-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.test_api_excel_driver"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case",
+    "value" : "{'case_id': '2', 'case_name': '测试两个字', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"张三\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 0,\\n        \"retdesc\": \"\"\\n    },\\n    \"errorMessage\": \"\",\\n    \"errorCode\": \"0\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\":\"${dynamic_num}\",\\n                \"checkGuestNameValid\":\"${dynamic_num}\"\\n            },\\n            \"total\":\"${dynamic_num}\",\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 99\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "2d1db2dfe94b2801.json",
+  "parameterValues" : [ "{'case_id': '2', 'case_name': '测试两个字', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"张三\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 0,\\n        \"retdesc\": \"\"\\n    },\\n    \"errorMessage\": \"\",\\n    \"errorCode\": \"0\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\":\"${dynamic_num}\",\\n                \"checkGuestNameValid\":\"${dynamic_num}\"\\n            },\\n            \"total\":\"${dynamic_num}\",\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 99\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+}

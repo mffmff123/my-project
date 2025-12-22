@@ -1,0 +1,231 @@
+{
+  "uid" : "4d5166189caecc29",
+  "name" : "test_api_case[4 - 测试]",
+  "fullName" : "testcases.test_api_excel_driver.TestAllDrivers#test_api_case",
+  "historyId" : "ccb323d80447d089ad4a3274b1024928",
+  "time" : {
+    "start" : 1765422192927,
+    "stop" : 1765422193074,
+    "duration" : 147
+  },
+  "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+  "descriptionHtml" : "<pre><code>    利用执行器执行用例\n\n    Args:\n        case (dict): 测试用例数据\n        request_handler: 请求处理器fixture\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "request_handler",
+    "time" : {
+      "start" : 1765422188589,
+      "stop" : 1765422188590,
+      "duration" : 1
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "data_handler",
+    "time" : {
+      "start" : 1765422188590,
+      "stop" : 1765422188590,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers",
+    "time" : {
+      "start" : 1765422192926,
+      "stop" : 1765422192926,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "clear_data_handler",
+    "time" : {
+      "start" : 1765422192926,
+      "stop" : 1765422192926,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "description" : "\n        利用执行器执行用例\n\n        Args:\n            case (dict): 测试用例数据\n            request_handler: 请求处理器fixture\n        ",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "执行用例: 4 - 测试",
+      "time" : {
+        "start" : 1765422192927,
+        "stop" : 1765422193074,
+        "duration" : 147
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "cc3b498d242fbc31",
+        "name" : "Curl命令",
+        "source" : "cc3b498d242fbc31.txt",
+        "type" : "text/plain",
+        "size" : 871
+      }, {
+        "uid" : "f0ab7e74c387f086",
+        "name" : "请求URL",
+        "source" : "f0ab7e74c387f086.txt",
+        "type" : "text/plain",
+        "size" : 43
+      }, {
+        "uid" : "611045fa61a78acc",
+        "name" : "请求头",
+        "source" : "611045fa61a78acc.json",
+        "type" : "application/json",
+        "size" : 844
+      }, {
+        "uid" : "db24f447d964a403",
+        "name" : "响应状态码",
+        "source" : "db24f447d964a403.txt",
+        "type" : "text/plain",
+        "size" : 3
+      }, {
+        "uid" : "b1f3a8c5e6a963cd",
+        "name" : "响应头",
+        "source" : "b1f3a8c5e6a963cd.json",
+        "type" : "application/json",
+        "size" : 1167
+      }, {
+        "uid" : "e81c02bf8dbd4879",
+        "name" : "响应体",
+        "source" : "e81c02bf8dbd4879.txt",
+        "type" : "text/plain",
+        "size" : 269
+      }, {
+        "uid" : "8b111a5d87f806f0",
+        "name" : "当前变量",
+        "source" : "8b111a5d87f806f0.json",
+        "type" : "application/json",
+        "size" : 14
+      } ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "attachmentsCount" : 7,
+      "shouldDisplayMessage" : false
+    } ],
+    "attachments" : [ {
+      "uid" : "15b5d456541b1cb2",
+      "name" : "log",
+      "source" : "15b5d456541b1cb2.txt",
+      "type" : "text/plain",
+      "size" : 5454
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 1,
+    "hasContent" : true,
+    "attachmentsCount" : 8,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ {
+    "name" : "_xunit_setup_method_fixture_TestAllDrivers::0",
+    "time" : {
+      "start" : 1765422193075,
+      "stop" : 1765422193075,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  }, {
+    "name" : "clear_data_handler::0",
+    "time" : {
+      "start" : 1765422193075,
+      "stop" : 1765422193075,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "labels" : [ {
+    "name" : "story",
+    "value" : "Excel测试用例执行"
+  }, {
+    "name" : "feature",
+    "value" : "API接口测试"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases"
+  }, {
+    "name" : "suite",
+    "value" : "test_api_excel_driver"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestAllDrivers"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-TO4CVT2"
+  }, {
+    "name" : "thread",
+    "value" : "9908-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.test_api_excel_driver"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case",
+    "value" : "{'case_id': '4', 'case_name': '测试', 'method': 'GET', 'url': 'https://www.ly.com/tapi/orderflow?orderno={{z}}', 'headers': '{\"Accept\":\"application/json, text/plain, */*\",\"Accept-Language\":\"zh-CN,zh;q=0.9\",\"Connection\":\"keep-alive\",\"Referer\":\"https://www.ly.com/hotel/orderdetail?orderno=100673961181&adultsNumber=1\",\"Sec-Fetch-Dest\":\"empty\",\"Sec-Fetch-Mode\":\"cors\",\"Sec-Fetch-Site\":\"same-origin\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\",\"appfrom\":\"16\",\"deviceid\":\"a36607af-5214-4e27-af0d-cda540e49f00\",\"lang\":\"zh-cn\",\"pageName\":\"orderdetail\",\"sec-ch-ua\":\"\",\"sec-ch-ua-mobile\":\"?0\",\"sec-ch-ua-platform\":\"Windows\",\"sectoken\":\"PCM^11ExF5xGpXbtRfBZeMR-bCbiDzAtKZWHWd9SKo8ltzZeOyno-z-r5oGLYWeoiyZ0y13iHHqX51g9YDO6RxDh2z8Q**\",\"timeZone\":\"8\",\"tmapi-client\":\"tpc\",\"traceid\":\"45364116-9fac-45ef-ab70-f8800bde1dc1\"}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"data\": null,\\n    \"errorMessage\": \"提示语\",\\n    \"errorCode\": \"PARAM_ERROR\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\": 0,\\n                \"translate\": 0\\n            },\\n            \"total\": 1,\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"translate\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 67\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": true\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "4d5166189caecc29.json",
+  "parameterValues" : [ "{'case_id': '4', 'case_name': '测试', 'method': 'GET', 'url': 'https://www.ly.com/tapi/orderflow?orderno={{z}}', 'headers': '{\"Accept\":\"application/json, text/plain, */*\",\"Accept-Language\":\"zh-CN,zh;q=0.9\",\"Connection\":\"keep-alive\",\"Referer\":\"https://www.ly.com/hotel/orderdetail?orderno=100673961181&adultsNumber=1\",\"Sec-Fetch-Dest\":\"empty\",\"Sec-Fetch-Mode\":\"cors\",\"Sec-Fetch-Site\":\"same-origin\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\",\"appfrom\":\"16\",\"deviceid\":\"a36607af-5214-4e27-af0d-cda540e49f00\",\"lang\":\"zh-cn\",\"pageName\":\"orderdetail\",\"sec-ch-ua\":\"\",\"sec-ch-ua-mobile\":\"?0\",\"sec-ch-ua-platform\":\"Windows\",\"sectoken\":\"PCM^11ExF5xGpXbtRfBZeMR-bCbiDzAtKZWHWd9SKo8ltzZeOyno-z-r5oGLYWeoiyZ0y13iHHqX51g9YDO6RxDh2z8Q**\",\"timeZone\":\"8\",\"tmapi-client\":\"tpc\",\"traceid\":\"45364116-9fac-45ef-ab70-f8800bde1dc1\"}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"data\": null,\\n    \"errorMessage\": \"提示语\",\\n    \"errorCode\": \"PARAM_ERROR\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\": 0,\\n                \"translate\": 0\\n            },\\n            \"total\": 1,\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"translate\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 67\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": true\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+}

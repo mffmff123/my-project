@@ -1,0 +1,243 @@
+{
+  "uid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+  "name" : "packages",
+  "children" : [ {
+    "name" : "testcases.test_api_excel_driver",
+    "children" : [ {
+      "name" : "test_api_case[1 - 测试一个字]",
+      "uid" : "fe3e943345fe0e97",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422188591,
+        "stop" : 1765422188897,
+        "duration" : 306
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '1', 'case_name': '测试一个字', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"张\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 13,\\n        \"retdesc\": \"请输入2-25字的中文姓名\"\\n    },\\n    \"errorMessage\": \"请输入2-25字的中文姓名\",\\n    \"errorCode\": \"13\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\":\"${dynamic_num}\",\\n                \"checkGuestNameValid\": \"${dynamic_num}\"\\n            },\\n            \"total\": \"${dynamic_num}\",\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 163\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[2 - 测试两个字]",
+      "uid" : "2d1db2dfe94b2801",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422188901,
+        "stop" : 1765422189126,
+        "duration" : 225
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '2', 'case_name': '测试两个字', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"张三\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 0,\\n        \"retdesc\": \"\"\\n    },\\n    \"errorMessage\": \"\",\\n    \"errorCode\": \"0\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\":\"${dynamic_num}\",\\n                \"checkGuestNameValid\":\"${dynamic_num}\"\\n            },\\n            \"total\":\"${dynamic_num}\",\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 99\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[3 - 测试三个字]",
+      "uid" : "8ede1d19f59d3c23",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422189131,
+        "stop" : 1765422189254,
+        "duration" : 123
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '3', 'case_name': '测试三个字', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"李四四\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 0,\\n        \"retdesc\": \"\"\\n    },\\n    \"errorMessage\": \"\",\\n    \"errorCode\": \"0\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\": 0,\\n                \"checkGuestNameValid\": 4\\n            },\\n            \"total\": 7,\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 99\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[4 - 测试四个字]",
+      "uid" : "eedcfb757e4bb382",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422189257,
+        "stop" : 1765422189399,
+        "duration" : 142
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '4', 'case_name': '测试四个字', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"王五赵六\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 0,\\n        \"retdesc\": \"\"\\n    },\\n    \"errorMessage\": \"\",\\n    \"errorCode\": \"0\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\": \"str\",\\n                \"checkGuestNameValid\": \"str\"\\n            },\\n            \"total\": \"str\",\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 99\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[5 - 测试25个字]",
+      "uid" : "b7ef9dece4da8e6",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422189403,
+        "stop" : 1765422189733,
+        "duration" : 330
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '5', 'case_name': '测试25个字', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"撒大苏打撒大苏打实打实的撒旦发射点撒旦发射点发和发\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 0,\\n        \"retdesc\": \"\"\\n    },\\n    \"errorMessage\": \"\",\\n    \"errorCode\": \"0\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\": 0,\\n                \"checkGuestNameValid\": 4\\n            },\\n            \"total\": 6,\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 99\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[6 - 测试26个字]",
+      "uid" : "f8e53d245a04c784",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422189737,
+        "stop" : 1765422189865,
+        "duration" : 128
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '6', 'case_name': '测试26个字', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"撒大苏打撒大苏打实打实的撒旦发射点撒旦发射点的的都是\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 13,\\n        \"retdesc\": \"请输入2-25字的中文姓名\"\\n    },\\n    \"errorMessage\": \"请输入2-25字的中文姓名\",\\n    \"errorCode\": \"13\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\": 0,\\n                \"checkGuestNameValid\": 7\\n            },\\n            \"total\": 9,\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 163\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[7 - 测试纯数字]",
+      "uid" : "914ccdfac6939000",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422189872,
+        "stop" : 1765422190057,
+        "duration" : 185
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '7', 'case_name': '测试纯数字', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"123456\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 2,\\n        \"retdesc\": \"请使用真实姓名\"\\n    },\\n    \"errorMessage\": \"请使用真实姓名\",\\n    \"errorCode\": \"2\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\": 0,\\n                \"checkGuestNameValid\": 7\\n            },\\n            \"total\": 10,\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 141\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[8 - 测试特殊字符]",
+      "uid" : "c3024d57ffb0ed7c",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422190061,
+        "stop" : 1765422190208,
+        "duration" : 147
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '8', 'case_name': '测试特殊字符', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"....*/-\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 2,\\n        \"retdesc\": \"请使用真实姓名\"\\n    },\\n    \"errorMessage\": \"请使用真实姓名\",\\n    \"errorCode\": \"2\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\": 0,\\n                \"checkGuestNameValid\": 7\\n            },\\n            \"total\": 10,\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 141\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[9 - 测试汉字和点的组合]",
+      "uid" : "3ad4d4c93d9310b7",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422190212,
+        "stop" : 1765422190352,
+        "duration" : 140
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '9', 'case_name': '测试汉字和点的组合', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"阿大撒..打算\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 12,\\n        \"retdesc\": \"请勿连续输入相同符号\"\\n    },\\n    \"errorMessage\": \"请勿连续输入相同符号\",\\n    \"errorCode\": \"12\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\": 0,\\n                \"checkGuestNameValid\": 7\\n            },\\n            \"total\": 9,\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 161\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[10 - 测试汉字和数字组合]",
+      "uid" : "39dad3b4f9390537",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422190356,
+        "stop" : 1765422190471,
+        "duration" : 115
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '10', 'case_name': '测试汉字和数字组合', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"撒旦撒112打算\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 2,\\n        \"retdesc\": \"请使用真实姓名\"\\n    },\\n    \"errorMessage\": \"请使用真实姓名\",\\n    \"errorCode\": \"2\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\": 0,\\n                \"checkGuestNameValid\": 8\\n            },\\n            \"total\": 10,\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 141\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[11 - 测试纯英文]",
+      "uid" : "c0aaa41af6541941",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422190475,
+        "stop" : 1765422190600,
+        "duration" : 125
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '11', 'case_name': '测试纯英文', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"gscvzds\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 15,\\n        \"retdesc\": \"英文姓和名需用“/”隔开，如Jack/Lee\"\\n    },\\n    \"errorMessage\": \"英文姓和名需用“/”隔开，如Jack/Lee\",\\n    \"errorCode\": \"15\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\": 0,\\n                \"checkGuestNameValid\": 7\\n            },\\n            \"total\": 9,\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 197\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[12 - 测试汉字和英文组合]",
+      "uid" : "ae679e72bad69c6",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422190606,
+        "stop" : 1765422190721,
+        "duration" : 115
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '12', 'case_name': '测试汉字和英文组合', 'method': 'POST', 'url': '/tapi/v2/checkguestname', 'headers': '{\"Content-Type\": \"application/json\"}', 'params': '', 'body': '{\"guestName\":\"弗杜戈ff撒\"}', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"payable\": false,\\n        \"retcode\": 1,\\n        \"retdesc\": \"不允许中英文混合\"\\n    },\\n    \"errorMessage\": \"不允许中英文混合\",\\n    \"errorCode\": \"1\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\": 0,\\n                \"checkGuestNameValid\": 6\\n            },\\n            \"total\": 7,\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"checkGuestNameValid\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 147\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[1 - 查询订单-正确订单号]",
+      "uid" : "3f0ba3a3c9c84865",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422190725,
+        "stop" : 1765422192304,
+        "duration" : 1579
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '1', 'case_name': '查询订单-正确订单号', 'method': 'GET', 'url': 'https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test', 'headers': '{}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"orderno\": \"0100673961181\"\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': 'z=json.orderno', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[2 - 测试]",
+      "uid" : "627498fddcd7218a",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422192308,
+        "stop" : 1765422192432,
+        "duration" : 124
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '2', 'case_name': '测试', 'method': 'GET', 'url': 'https://www.ly.com/tapi/orderflow?orderno={{z}}', 'headers': '{\"Accept\":\"application/json, text/plain, */*\",\"Accept-Language\":\"zh-CN,zh;q=0.9\",\"Connection\":\"keep-alive\",\"Referer\":\"https://www.ly.com/hotel/orderdetail?orderno=100673961181&adultsNumber=1\",\"Sec-Fetch-Dest\":\"empty\",\"Sec-Fetch-Mode\":\"cors\",\"Sec-Fetch-Site\":\"same-origin\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\",\"appfrom\":\"16\",\"deviceid\":\"a36607af-5214-4e27-af0d-cda540e49f00\",\"lang\":\"zh-cn\",\"pageName\":\"orderdetail\",\"sec-ch-ua\":\"\",\"sec-ch-ua-mobile\":\"?0\",\"sec-ch-ua-platform\":\"Windows\",\"sectoken\":\"PCM^11ExF5xGpXbtRfBZeMR-bCbiDzAtKZWHWd9SKo8ltzZeOyno-z-r5oGLYWeoiyZ0y13iHHqX51g9YDO6RxDh2z8Q**\",\"timeZone\":\"8\",\"tmapi-client\":\"tpc\",\"traceid\":\"45364116-9fac-45ef-ab70-f8800bde1dc1\"}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"data\": {\\n        \"orderFlowDetails\": [\\n            {\\n                \"opTime\": \"2025-12-08 17:32\",\\n                \"opDesc\": \"您提交了订单，请等待系统审核\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-08 17:32\",\\n                \"opDesc\": \"您的订单信息已经通知酒店；请等待酒店确认\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-08 17:32\",\\n                \"opDesc\": \"您的预订信息酒店正在处理中，预计在2025-12-08 18:02前通知您处理结果。\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-08 17:32\",\\n                \"opDesc\": \"酒店已确认您的房间预订成功\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-09 03:00\",\\n                \"opDesc\": \"酒店通知：您未如约入住，点击入住反馈通知我们实际入住信息\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-09 09:33\",\\n                \"opDesc\": \"我们已经收到了您的入住反馈预计将在48小时之内与酒店核实\"\\n            },\\n            {\\n                \"opTime\": \"2025-12-09 09:33\",\\n                \"opDesc\": \"您未如约入住酒店\"\\n            }\\n        ]\\n    },\\n    \"errorMessage\": \"\",\\n    \"errorCode\": \"\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"getOrderFlowDetail\": 19,\\n                \"aspectAddTraceLogTime\": 0,\\n                \"translate\": 0\\n            },\\n            \"total\": 20,\\n            \"count\": {\\n                \"getOrderFlowDetail\": 1,\\n                \"aspectAddTraceLogTime\": 1,\\n                \"translate\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 795\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": false\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[3 - 查询订单-订单号为空]",
+      "uid" : "44358596389d3bd",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422192437,
+        "stop" : 1765422192923,
+        "duration" : 486
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '3', 'case_name': '查询订单-订单号为空', 'method': 'GET', 'url': 'https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test1', 'headers': '{}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"orderno\": \" \"\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': 'z=json.orderno', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[4 - 测试]",
+      "uid" : "4d5166189caecc29",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422192927,
+        "stop" : 1765422193074,
+        "duration" : 147
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '4', 'case_name': '测试', 'method': 'GET', 'url': 'https://www.ly.com/tapi/orderflow?orderno={{z}}', 'headers': '{\"Accept\":\"application/json, text/plain, */*\",\"Accept-Language\":\"zh-CN,zh;q=0.9\",\"Connection\":\"keep-alive\",\"Referer\":\"https://www.ly.com/hotel/orderdetail?orderno=100673961181&adultsNumber=1\",\"Sec-Fetch-Dest\":\"empty\",\"Sec-Fetch-Mode\":\"cors\",\"Sec-Fetch-Site\":\"same-origin\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\",\"appfrom\":\"16\",\"deviceid\":\"a36607af-5214-4e27-af0d-cda540e49f00\",\"lang\":\"zh-cn\",\"pageName\":\"orderdetail\",\"sec-ch-ua\":\"\",\"sec-ch-ua-mobile\":\"?0\",\"sec-ch-ua-platform\":\"Windows\",\"sectoken\":\"PCM^11ExF5xGpXbtRfBZeMR-bCbiDzAtKZWHWd9SKo8ltzZeOyno-z-r5oGLYWeoiyZ0y13iHHqX51g9YDO6RxDh2z8Q**\",\"timeZone\":\"8\",\"tmapi-client\":\"tpc\",\"traceid\":\"45364116-9fac-45ef-ab70-f8800bde1dc1\"}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"data\": null,\\n    \"errorMessage\": \"提示语\",\\n    \"errorCode\": \"PARAM_ERROR\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"aspectAddTraceLogTime\": 0,\\n                \"translate\": 0\\n            },\\n            \"total\": 1,\\n            \"count\": {\\n                \"aspectAddTraceLogTime\": 1,\\n                \"translate\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 67\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": true\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[5 - 查询订单-错误订单号]",
+      "uid" : "c7759af61b29594",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422193078,
+        "stop" : 1765422194055,
+        "duration" : 977
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '5', 'case_name': '查询订单-错误订单号', 'method': 'GET', 'url': 'https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test2', 'headers': '{}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"orderno\": \"123456789\"\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': 'z=json.orderno', 'save_var_name': '', 'validate': ''}" ]
+    }, {
+      "name" : "test_api_case[6 - 测试]",
+      "uid" : "98e3bef4ccce9a8c",
+      "parentUid" : "3ab197281c1ac4c90a5225429a243d2e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765422194059,
+        "stop" : 1765422194223,
+        "duration" : 164
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ "{'case_id': '6', 'case_name': '测试', 'method': 'GET', 'url': 'https://www.ly.com/tapi/orderflow?orderno={{z}}', 'headers': '{\"Accept\":\"application/json, text/plain, */*\",\"Accept-Language\":\"zh-CN,zh;q=0.9\",\"Connection\":\"keep-alive\",\"Referer\":\"https://www.ly.com/hotel/orderdetail?orderno=100673961181&adultsNumber=1\",\"Sec-Fetch-Dest\":\"empty\",\"Sec-Fetch-Mode\":\"cors\",\"Sec-Fetch-Site\":\"same-origin\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\",\"appfrom\":\"16\",\"deviceid\":\"a36607af-5214-4e27-af0d-cda540e49f00\",\"lang\":\"zh-cn\",\"pageName\":\"orderdetail\",\"sec-ch-ua\":\"\",\"sec-ch-ua-mobile\":\"?0\",\"sec-ch-ua-platform\":\"Windows\",\"sectoken\":\"PCM^11ExF5xGpXbtRfBZeMR-bCbiDzAtKZWHWd9SKo8ltzZeOyno-z-r5oGLYWeoiyZ0y13iHHqX51g9YDO6RxDh2z8Q**\",\"timeZone\":\"8\",\"tmapi-client\":\"tpc\",\"traceid\":\"45364116-9fac-45ef-ab70-f8800bde1dc1\"}', 'params': '', 'body': '', 'expected_status': '200', 'expected_content': '{\\n    \"data\": \"123456789\",\\n    \"errorMessage\": \"无效查询，该订单不属于当前登录用户。如有疑问请联系客服，客服电话：95711\",\\n    \"errorCode\": \"提示语\",\\n    \"meta\": {\\n        \"cost\": {\\n            \"sub\": {\\n                \"getOrderDetail\": 20,\\n                \"aspectAddTraceLogTime\": 0,\\n                \"translate\": 0\\n            },\\n            \"total\": 23,\\n            \"count\": {\\n                \"getOrderDetail\": 1,\\n                \"aspectAddTraceLogTime\": 1,\\n                \"translate\": 1\\n            }\\n        },\\n        \"size\": {\\n            \"outer\": 179\\n        },\\n        \"useCache\": {\\n            \"all\": 0\\n        }\\n    },\\n    \"oriLangTextList\": null,\\n    \"error\": true\\n}', 'json_path': '', 'expected_json_value': '', 'extract_key': '', 'save_var_name': '', 'validate': ''}" ]
+    } ],
+    "uid" : "testcases.test_api_excel_driver"
+  } ]
+}

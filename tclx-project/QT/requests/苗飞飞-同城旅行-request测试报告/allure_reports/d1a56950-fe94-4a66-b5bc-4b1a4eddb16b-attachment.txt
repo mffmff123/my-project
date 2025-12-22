@@ -1,0 +1,1 @@
+curl -X GET --data '' https://c8ad11b6-7f95-422f-b174-e3c63c8aaf65.mock.pstmn.io/test2
